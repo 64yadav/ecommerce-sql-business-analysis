@@ -168,7 +168,7 @@ This project gave me practice with:
 
 5. Create the four tables using `create_tables.sql`.
 6. Import the CSV files into their matching tables.
-7. Open the analysis script and run the queries in order.
+7. Open `ecommerce_sales_analysis.sql` in MySQL Workbench and run the queries in order.
 
 **A note about temporary tables:** the script creates `allinfoo` and `months` as temporary tables. Run the script in the same MySQL connection/session. If you run it again in that session, drop the existing temporary tables first:
 
@@ -182,7 +182,7 @@ DROP TEMPORARY TABLE IF EXISTS months;
 ```text
 ecommerce-sql-analysis/
 │
-├── Ecomerce_SQL_Query.sql
+├── ecommerce_sales_analysis.sql
 ├── create_tables.sql
 ├── customers.csv
 ├── products.csv

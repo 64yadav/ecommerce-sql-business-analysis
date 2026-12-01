@@ -1,0 +1,41 @@
+product_id,product_name,category,price
+2001,Wireless Mouse,Electronics,431.75
+2002,Keyboard,Electronics,2175.46
+2003,Headphones,Electronics,4632.4
+2004,USB Hub,Electronics,2863.35
+2005,Power Bank,Electronics,3991.2
+2006,Webcam,Electronics,595.67
+2007,Bluetooth Speaker,Electronics,2671.17
+2008,Monitor Stand,Electronics,1489.57
+2009,T-Shirt,Fashion,820.28
+2010,Jeans,Fashion,1229.1
+2011,Sneakers,Fashion,2687.66
+2012,Backpack,Fashion,833.97
+2013,Hoodie,Fashion,2057.84
+2014,Watch,Fashion,3630.13
+2015,Cap,Fashion,1422.66
+2016,Wallet,Fashion,208.43
+2017,Mixer Grinder,Home & Kitchen,836.05
+2018,Water Bottle,Home & Kitchen,457.83
+2019,Cookware Set,Home & Kitchen,201.18
+2020,Bedsheet,Home & Kitchen,4486.36
+2021,Storage Box,Home & Kitchen,219.17
+2022,Desk Lamp,Home & Kitchen,1751.89
+2023,Lunch Box,Home & Kitchen,1861.3
+2024,Electric Kettle,Home & Kitchen,278.94
+2025,Fiction Novel,Books,189.71
+2026,Exam Guide,Books,5774.14
+2027,Business Book,Books,1396.97
+2028,Python Handbook,Books,1408.81
+2029,SQL Workbook,Books,996.37
+2030,Biography,Books,1967.64
+2031,Children Book,Books,1946.52
+2032,History Book,Books,5385.11
+2033,Face Wash,Beauty,227.05
+2034,Shampoo,Beauty,1325.77
+2035,Moisturizer,Beauty,1557.22
+2036,Sunscreen,Beauty,230.37
+2037,Body Lotion,Beauty,2023.31
+2038,Perfume,Beauty,474.19
+2039,Hair Oil,Beauty,6095.36
+2040,Lip Balm,Beauty,6311.84

@@ -1,0 +1,1801 @@
+order_id,customer_id,order_date,order_status,payment_mode
+50001,1323,2025-04-08,Shipped,UPI
+50002,1339,2024-11-22,Cancelled,Credit Card
+50003,1115,2025-10-11,Delivered,Wallet
+50004,1100,2024-07-30,Delivered,UPI
+50005,1296,2025-12-03,Delivered,Wallet
+50006,1110,2024-04-17,Delivered,UPI
+50007,1121,2024-08-12,Delivered,Net Banking
+50008,1338,2024-11-25,Shipped,Wallet
+50009,1331,2024-05-28,Delivered,Cash
+50010,1449,2024-07-17,Shipped,UPI
+50011,1471,2025-06-13,Delivered,UPI
+50012,1196,2024-08-26,Delivered,UPI
+50013,1477,2024-10-10,Processing,UPI
+50014,1229,2024-04-27,Processing,Cash
+50015,1120,2025-04-30,Delivered,UPI
+50016,1433,2024-10-19,Delivered,Credit Card
+50017,1203,2025-05-06,Delivered,Debit Card
+50018,1329,2025-07-03,Delivered,UPI
+50019,1227,2025-11-25,Delivered,UPI
+50020,1467,2024-12-05,Delivered,Credit Card
+50021,1303,2025-06-29,Returned,Wallet
+50022,1416,2025-03-12,Delivered,Debit Card
+50023,1370,2024-05-31,Delivered,Net Banking
+50024,1100,2025-06-05,Delivered,Cash
+50025,1149,2024-06-19,Delivered,Cash
+50026,1218,2025-12-22,Delivered,UPI
+50027,1236,2025-12-28,Cancelled,UPI
+50028,1309,2025-02-20,Delivered,Net Banking
+50029,1173,2024-06-09,Shipped,Credit Card
+50030,1467,2025-08-04,Cancelled,Net Banking
+50031,1338,2024-12-19,Delivered,Debit Card
+50032,1002,2024-05-25,Shipped,Net Banking
+50033,1226,2025-03-27,Delivered,UPI
+50034,1471,2025-06-15,Shipped,Debit Card
+50035,1116,2024-09-14,Delivered,Debit Card
+50036,1056,2024-01-12,Delivered,UPI
+50037,1027,2024-08-02,Delivered,UPI
+50038,1364,2025-10-31,Delivered,Wallet
+50039,1100,2025-11-13,Delivered,Wallet
+50040,1441,2024-02-12,Delivered,Credit Card
+50041,1334,2025-08-13,Shipped,UPI
+50042,1431,2025-10-20,Delivered,UPI
+50043,1481,2024-12-30,Delivered,UPI
+50044,1471,2024-07-17,Delivered,Wallet
+50045,1363,2024-06-15,Shipped,UPI
+50046,1133,2024-09-29,Delivered,Debit Card
+50047,1038,2024-07-26,Delivered,Wallet
+50048,1391,2024-08-29,Processing,Net Banking
+50049,1141,2025-04-23,Returned,Debit Card
+50050,1338,2025-01-23,Delivered,UPI
+50051,1296,2025-08-06,Delivered,Debit Card
+50052,1038,2025-01-30,Processing,UPI
+50053,1045,2025-11-26,Delivered,Wallet
+50054,1456,2024-03-29,Delivered,UPI
+50055,1403,2025-08-22,Delivered,Wallet
+50056,1392,2025-01-23,Shipped,Credit Card
+50057,1110,2025-07-17,Delivered,Credit Card
+50058,1494,2025-02-02,Delivered,Cash
+50059,1207,2024-12-13,Delivered,Debit Card
+50060,1106,2024-03-27,Delivered,UPI
+50061,1087,2024-05-07,Delivered,Debit Card
+50062,1015,2025-03-07,Delivered,UPI
+50063,1390,2024-08-25,Delivered,Wallet
+50064,1263,2024-04-04,Delivered,Debit Card
+50065,1448,2024-07-18,Cancelled,Cash
+50066,1212,2024-12-26,Delivered,UPI
+50067,1245,2024-11-01,Delivered,Credit Card
+50068,1248,2025-09-23,Delivered,Wallet
+50069,1050,2025-07-15,Delivered,UPI
+50070,1225,2025-04-09,Delivered,Debit Card
+50071,1446,2025-01-22,Delivered,Debit Card
+50072,1160,2024-06-08,Delivered,Credit Card
+50073,1412,2024-11-08,Cancelled,Debit Card
+50074,1407,2025-12-29,Delivered,UPI
+50075,1259,2025-12-13,Delivered,UPI
+50076,1356,2025-05-18,Delivered,Debit Card
+50077,1370,2025-10-26,Processing,Wallet
+50078,1051,2025-01-09,Cancelled,UPI
+50079,1201,2024-06-04,Delivered,UPI
+50080,1311,2025-12-03,Delivered,Debit Card
+50081,1448,2024-11-20,Returned,UPI
+50082,1105,2024-11-28,Delivered,Credit Card
+50083,1318,2025-09-20,Delivered,Credit Card
+50084,1379,2024-10-21,Delivered,Net Banking
+50085,1457,2025-12-07,Delivered,Debit Card
+50086,1346,2025-01-08,Delivered,Debit Card
+50087,1006,2024-10-22,Processing,Net Banking
+50088,1381,2024-01-08,Delivered,Cash
+50089,1129,2024-07-18,Delivered,Credit Card
+50090,1211,2025-02-23,Delivered,Net Banking
+50091,1158,2024-11-16,Returned,UPI
+50092,1227,2024-12-25,Delivered,Net Banking
+50093,1449,2024-01-21,Delivered,Credit Card
+50094,1351,2025-06-30,Delivered,UPI
+50095,1181,2025-09-25,Delivered,Cash
+50096,1495,2025-05-18,Shipped,Credit Card
+50097,1444,2024-11-03,Delivered,Wallet
+50098,1039,2025-03-05,Delivered,Debit Card
+50099,1238,2025-05-02,Delivered,UPI
+50100,1092,2024-04-13,Shipped,Debit Card
+50101,1226,2025-01-07,Delivered,UPI
+50102,1036,2025-07-05,Delivered,Debit Card
+50103,1451,2024-04-08,Delivered,UPI
+50104,1366,2025-03-12,Cancelled,UPI
+50105,1181,2025-01-22,Delivered,Credit Card
+50106,1295,2025-07-15,Delivered,Debit Card
+50107,1337,2025-10-29,Delivered,UPI
+50108,1357,2025-11-29,Delivered,Net Banking
+50109,1092,2025-01-29,Delivered,Net Banking
+50110,1254,2024-08-17,Delivered,Debit Card
+50111,1128,2025-02-02,Delivered,Credit Card
+50112,1150,2025-02-19,Delivered,Credit Card
+50113,1441,2025-11-12,Delivered,UPI
+50114,1402,2024-04-25,Delivered,UPI
+50115,1262,2025-09-22,Delivered,Cash
+50116,1004,2024-01-16,Delivered,UPI
+50117,1184,2025-08-14,Delivered,Debit Card
+50118,1249,2024-04-23,Returned,Wallet
+50119,1368,2024-02-17,Returned,Credit Card
+50120,1090,2025-04-05,Delivered,Credit Card
+50121,1183,2025-04-24,Delivered,Cash
+50122,1308,2024-01-12,Delivered,UPI
+50123,1319,2024-10-30,Cancelled,Wallet
+50124,1290,2024-05-25,Delivered,Wallet
+50125,1185,2024-12-27,Delivered,Cash
+50126,1006,2024-07-10,Delivered,Credit Card
+50127,1225,2024-08-26,Delivered,UPI
+50128,1144,2024-03-24,Delivered,UPI
+50129,1440,2025-11-04,Delivered,Net Banking
+50130,1323,2025-10-12,Delivered,UPI
+50131,1301,2025-07-21,Delivered,Debit Card
+50132,1308,2025-07-23,Shipped,Debit Card
+50133,1192,2025-12-17,Processing,Cash
+50134,1386,2025-07-04,Cancelled,Cash
+50135,1056,2024-12-22,Processing,Wallet
+50136,1384,2025-03-10,Delivered,Debit Card
+50137,1160,2025-11-11,Cancelled,Wallet
+50138,1308,2024-05-30,Delivered,Debit Card
+50139,1114,2025-04-19,Delivered,Net Banking
+50140,1454,2024-12-16,Delivered,Debit Card
+50141,1037,2025-05-26,Delivered,Debit Card
+50142,1483,2024-12-19,Shipped,Debit Card
+50143,1399,2025-11-27,Delivered,UPI
+50144,1273,2024-10-12,Delivered,UPI
+50145,1003,2025-08-14,Delivered,Wallet
+50146,1199,2024-12-12,Cancelled,Net Banking
+50147,1206,2024-01-19,Delivered,Wallet
+50148,1286,2024-05-30,Delivered,Debit Card
+50149,1107,2024-07-17,Delivered,Credit Card
+50150,1158,2024-03-29,Shipped,UPI
+50151,1498,2025-09-11,Processing,Cash
+50152,1361,2024-02-14,Returned,UPI
+50153,1059,2024-10-30,Delivered,UPI
+50154,1478,2024-01-14,Cancelled,UPI
+50155,1172,2024-09-17,Delivered,UPI
+50156,1460,2024-01-09,Delivered,UPI
+50157,1279,2024-11-12,Processing,UPI
+50158,1035,2025-02-09,Delivered,Credit Card
+50159,1256,2024-06-20,Shipped,Cash
+50160,1116,2024-09-28,Delivered,Credit Card
+50161,1318,2024-11-02,Delivered,UPI
+50162,1380,2024-02-04,Delivered,Net Banking
+50163,1337,2024-02-03,Delivered,Wallet
+50164,1403,2025-09-12,Delivered,Debit Card
+50165,1213,2025-06-22,Delivered,Credit Card
+50166,1121,2025-08-21,Delivered,Credit Card
+50167,1168,2025-02-14,Delivered,Debit Card
+50168,1404,2025-06-10,Delivered,UPI
+50169,1238,2024-01-25,Processing,Wallet
+50170,1213,2024-08-31,Delivered,Cash
+50171,1162,2024-02-07,Delivered,Credit Card
+50172,1190,2025-10-22,Delivered,Wallet
+50173,1101,2024-07-05,Shipped,Net Banking
+50174,1068,2024-02-17,Returned,UPI
+50175,1046,2024-09-30,Delivered,Wallet
+50176,1096,2024-01-27,Delivered,Credit Card
+50177,1476,2025-02-11,Delivered,UPI
+50178,1031,2024-08-27,Delivered,Credit Card
+50179,1372,2024-02-19,Delivered,Cash
+50180,1200,2024-02-05,Delivered,Cash
+50181,1326,2025-12-03,Shipped,Net Banking
+50182,1285,2025-03-16,Delivered,Cash
+50183,1055,2024-04-09,Delivered,UPI
+50184,1043,2024-12-21,Delivered,Cash
+50185,1361,2024-09-02,Delivered,Net Banking
+50186,1062,2024-02-18,Shipped,UPI
+50187,1248,2025-11-09,Cancelled,Debit Card
+50188,1205,2024-06-12,Delivered,Debit Card
+50189,1202,2025-12-02,Processing,Credit Card
+50190,1096,2024-08-21,Delivered,Wallet
+50191,1268,2024-05-28,Processing,Credit Card
+50192,1478,2025-05-07,Delivered,UPI
+50193,1065,2025-02-06,Shipped,Debit Card
+50194,1345,2024-04-04,Delivered,UPI
+50195,1289,2024-03-28,Processing,UPI
+50196,1171,2024-01-25,Delivered,Debit Card
+50197,1353,2025-03-02,Delivered,UPI
+50198,1135,2024-02-19,Delivered,Wallet
+50199,1480,2024-01-22,Returned,Credit Card
+50200,1379,2025-09-30,Delivered,Debit Card
+50201,1068,2025-01-16,Cancelled,Credit Card
+50202,1076,2025-05-27,Delivered,Net Banking
+50203,1485,2025-11-30,Delivered,UPI
+50204,1459,2025-12-11,Delivered,UPI
+50205,1412,2025-07-08,Delivered,Credit Card
+50206,1372,2024-10-06,Returned,UPI
+50207,1150,2025-08-09,Delivered,UPI
+50208,1060,2025-02-18,Shipped,Cash
+50209,1339,2024-07-08,Delivered,UPI
+50210,1331,2025-10-26,Delivered,UPI
+50211,1072,2024-10-07,Delivered,Credit Card
+50212,1069,2025-04-24,Delivered,UPI
+50213,1252,2024-02-15,Delivered,Debit Card
+50214,1113,2024-03-30,Shipped,Credit Card
+50215,1197,2025-12-03,Delivered,Net Banking
+50216,1373,2025-05-20,Cancelled,Credit Card
+50217,1252,2025-12-04,Delivered,Credit Card
+50218,1071,2024-05-16,Delivered,UPI
+50219,1056,2024-08-20,Processing,Credit Card
+50220,1076,2024-06-03,Delivered,Cash
+50221,1417,2024-03-22,Processing,Wallet
+50222,1312,2025-02-10,Delivered,Debit Card
+50223,1358,2024-10-09,Delivered,Credit Card
+50224,1481,2025-07-09,Delivered,Debit Card
+50225,1096,2024-07-13,Delivered,UPI
+50226,1366,2025-07-25,Delivered,Cash
+50227,1033,2025-11-18,Delivered,UPI
+50228,1351,2025-10-12,Delivered,UPI
+50229,1093,2024-04-29,Delivered,UPI
+50230,1458,2025-07-07,Delivered,Debit Card
+50231,1499,2024-03-13,Delivered,Debit Card
+50232,1333,2025-08-31,Delivered,UPI
+50233,1138,2025-08-09,Shipped,UPI
+50234,1372,2025-04-23,Cancelled,Cash
+50235,1317,2024-10-14,Delivered,Credit Card
+50236,1262,2025-05-02,Shipped,Credit Card
+50237,1189,2024-11-17,Cancelled,UPI
+50238,1494,2025-11-29,Returned,Wallet
+50239,1118,2024-12-03,Delivered,Wallet
+50240,1225,2025-05-24,Delivered,Credit Card
+50241,1379,2024-03-28,Delivered,UPI
+50242,1199,2025-10-13,Cancelled,Debit Card
+50243,1189,2024-08-27,Processing,UPI
+50244,1340,2025-08-27,Delivered,Cash
+50245,1270,2024-05-05,Shipped,Cash
+50246,1207,2025-03-18,Shipped,Wallet
+50247,1321,2025-08-22,Shipped,Credit Card
+50248,1254,2024-05-16,Cancelled,Debit Card
+50249,1130,2025-02-18,Cancelled,Credit Card
+50250,1068,2024-11-12,Delivered,Credit Card
+50251,1036,2024-09-18,Processing,UPI
+50252,1165,2025-06-02,Delivered,UPI
+50253,1113,2025-09-13,Delivered,UPI
+50254,1414,2024-03-30,Delivered,Debit Card
+50255,1356,2024-09-06,Delivered,Credit Card
+50256,1324,2025-07-16,Shipped,UPI
+50257,1459,2025-05-19,Shipped,Credit Card
+50258,1366,2025-03-28,Processing,UPI
+50259,1042,2024-06-05,Delivered,Credit Card
+50260,1443,2025-09-12,Delivered,Debit Card
+50261,1024,2025-05-01,Delivered,UPI
+50262,1186,2025-06-14,Delivered,Wallet
+50263,1236,2025-12-24,Delivered,Net Banking
+50264,1200,2025-05-12,Delivered,UPI
+50265,1199,2025-07-01,Delivered,Debit Card
+50266,1097,2025-01-17,Shipped,Credit Card
+50267,1054,2024-04-19,Shipped,UPI
+50268,1118,2025-08-17,Delivered,Debit Card
+50269,1006,2024-06-11,Cancelled,UPI
+50270,1431,2024-09-21,Delivered,Cash
+50271,1165,2025-08-13,Delivered,Credit Card
+50272,1071,2024-09-17,Cancelled,Credit Card
+50273,1379,2025-02-17,Delivered,Net Banking
+50274,1250,2024-06-05,Delivered,UPI
+50275,1099,2025-12-25,Delivered,UPI
+50276,1158,2024-01-29,Delivered,Cash
+50277,1256,2024-01-16,Delivered,Cash
+50278,1407,2025-05-16,Processing,UPI
+50279,1385,2025-01-27,Delivered,UPI
+50280,1160,2025-11-29,Delivered,Debit Card
+50281,1392,2024-01-30,Delivered,Wallet
+50282,1198,2025-02-21,Delivered,Cash
+50283,1119,2024-04-25,Cancelled,Wallet
+50284,1147,2024-11-17,Shipped,UPI
+50285,1102,2025-01-08,Delivered,UPI
+50286,1212,2025-03-17,Cancelled,Credit Card
+50287,1054,2025-10-30,Delivered,UPI
+50288,1141,2024-11-05,Delivered,UPI
+50289,1107,2025-05-11,Delivered,UPI
+50290,1469,2025-12-06,Delivered,UPI
+50291,1130,2025-10-30,Cancelled,Cash
+50292,1484,2025-03-17,Delivered,UPI
+50293,1222,2025-12-23,Shipped,Debit Card
+50294,1391,2024-06-04,Delivered,Net Banking
+50295,1451,2025-07-25,Delivered,Credit Card
+50296,1432,2025-10-24,Delivered,Debit Card
+50297,1496,2025-02-28,Delivered,UPI
+50298,1430,2024-07-26,Processing,UPI
+50299,1259,2024-08-31,Delivered,UPI
+50300,1341,2025-05-09,Processing,Wallet
+50301,1352,2025-10-21,Processing,Credit Card
+50302,1338,2024-03-03,Cancelled,UPI
+50303,1151,2024-07-23,Delivered,Debit Card
+50304,1090,2024-07-25,Delivered,Debit Card
+50305,1259,2025-12-27,Delivered,Cash
+50306,1032,2024-07-26,Delivered,UPI
+50307,1014,2024-09-09,Delivered,Credit Card
+50308,1164,2024-03-29,Processing,Debit Card
+50309,1486,2024-09-20,Cancelled,Cash
+50310,1118,2025-07-31,Delivered,Cash
+50311,1124,2025-10-28,Shipped,UPI
+50312,1201,2024-09-20,Delivered,Wallet
+50313,1458,2024-10-12,Delivered,Debit Card
+50314,1390,2025-07-06,Delivered,Credit Card
+50315,1440,2024-06-23,Delivered,UPI
+50316,1211,2025-05-25,Delivered,UPI
+50317,1158,2024-02-18,Delivered,Debit Card
+50318,1241,2024-03-05,Delivered,Credit Card
+50319,1306,2025-03-19,Shipped,Credit Card
+50320,1184,2025-10-09,Delivered,Debit Card
+50321,1033,2025-02-13,Delivered,Credit Card
+50322,1144,2025-07-28,Delivered,Debit Card
+50323,1030,2024-10-23,Returned,Debit Card
+50324,1331,2025-06-07,Delivered,Debit Card
+50325,1482,2024-11-23,Cancelled,Wallet
+50326,1393,2024-06-26,Delivered,UPI
+50327,1223,2025-02-16,Delivered,UPI
+50328,1212,2025-08-30,Delivered,UPI
+50329,1300,2024-01-03,Delivered,Net Banking
+50330,1382,2025-01-03,Delivered,UPI
+50331,1300,2025-08-15,Delivered,UPI
+50332,1257,2024-01-28,Processing,UPI
+50333,1194,2024-03-26,Delivered,Debit Card
+50334,1433,2025-02-16,Delivered,Debit Card
+50335,1127,2025-12-11,Cancelled,UPI
+50336,1263,2025-07-19,Processing,UPI
+50337,1407,2025-01-07,Delivered,UPI
+50338,1193,2024-04-24,Processing,UPI
+50339,1021,2024-02-26,Delivered,UPI
+50340,1107,2025-12-04,Delivered,Debit Card
+50341,1323,2025-08-18,Delivered,Wallet
+50342,1236,2024-02-06,Shipped,UPI
+50343,1451,2024-05-28,Delivered,Wallet
+50344,1183,2024-02-21,Delivered,UPI
+50345,1411,2025-06-24,Shipped,UPI
+50346,1051,2024-09-14,Delivered,Credit Card
+50347,1205,2024-09-13,Delivered,Debit Card
+50348,1447,2025-06-27,Shipped,Debit Card
+50349,1165,2025-04-21,Delivered,Debit Card
+50350,1064,2024-05-28,Delivered,Wallet
+50351,1375,2024-09-29,Delivered,Debit Card
+50352,1021,2025-09-08,Delivered,UPI
+50353,1401,2025-11-03,Delivered,Debit Card
+50354,1003,2025-07-09,Delivered,Wallet
+50355,1094,2024-01-17,Processing,UPI
+50356,1046,2024-07-17,Delivered,UPI
+50357,1404,2025-07-09,Delivered,UPI
+50358,1486,2025-11-08,Delivered,Debit Card
+50359,1321,2025-07-29,Delivered,Credit Card
+50360,1431,2024-09-27,Delivered,Debit Card
+50361,1239,2025-11-08,Delivered,Credit Card
+50362,1175,2024-08-01,Delivered,Net Banking
+50363,1025,2024-10-03,Delivered,UPI
+50364,1012,2025-09-21,Cancelled,Credit Card
+50365,1494,2024-10-15,Shipped,Debit Card
+50366,1027,2025-03-20,Delivered,Net Banking
+50367,1435,2025-12-06,Processing,UPI
+50368,1003,2024-06-03,Cancelled,UPI
+50369,1221,2025-02-09,Cancelled,UPI
+50370,1499,2025-05-24,Shipped,Debit Card
+50371,1250,2024-10-02,Processing,UPI
+50372,1271,2024-09-17,Delivered,UPI
+50373,1355,2024-05-15,Delivered,UPI
+50374,1468,2025-03-28,Delivered,UPI
+50375,1209,2024-07-17,Delivered,UPI
+50376,1179,2025-09-20,Delivered,Credit Card
+50377,1278,2024-07-09,Delivered,Net Banking
+50378,1346,2025-08-22,Returned,Credit Card
+50379,1186,2024-04-03,Shipped,Net Banking
+50380,1123,2024-10-26,Delivered,UPI
+50381,1472,2024-06-29,Delivered,UPI
+50382,1067,2024-04-15,Delivered,Net Banking
+50383,1403,2025-10-10,Delivered,UPI
+50384,1111,2024-10-28,Delivered,Debit Card
+50385,1247,2025-10-16,Delivered,Credit Card
+50386,1045,2024-08-10,Shipped,Net Banking
+50387,1092,2024-08-30,Delivered,Credit Card
+50388,1037,2024-10-02,Delivered,Wallet
+50389,1037,2024-05-28,Delivered,Cash
+50390,1313,2024-07-15,Delivered,UPI
+50391,1428,2025-07-28,Delivered,UPI
+50392,1254,2025-12-14,Delivered,UPI
+50393,1338,2024-12-18,Processing,Net Banking
+50394,1397,2025-01-28,Delivered,Cash
+50395,1047,2024-06-22,Shipped,UPI
+50396,1086,2025-01-24,Cancelled,Cash
+50397,1179,2025-12-30,Delivered,Cash
+50398,1267,2024-09-28,Delivered,Credit Card
+50399,1196,2025-03-11,Delivered,UPI
+50400,1204,2025-07-31,Shipped,Debit Card
+50401,1464,2025-08-19,Delivered,UPI
+50402,1485,2024-12-06,Delivered,Credit Card
+50403,1122,2025-01-23,Delivered,UPI
+50404,1067,2025-07-09,Processing,Credit Card
+50405,1470,2025-02-03,Delivered,Debit Card
+50406,1072,2024-02-26,Processing,UPI
+50407,1240,2024-11-18,Delivered,Cash
+50408,1205,2024-08-13,Shipped,UPI
+50409,1303,2024-03-15,Delivered,UPI
+50410,1228,2024-04-10,Shipped,UPI
+50411,1374,2025-09-17,Delivered,UPI
+50412,1143,2025-11-20,Delivered,Debit Card
+50413,1327,2024-09-03,Delivered,UPI
+50414,1099,2024-04-26,Delivered,UPI
+50415,1353,2025-08-03,Delivered,Credit Card
+50416,1230,2024-07-11,Cancelled,Credit Card
+50417,1083,2024-10-22,Processing,UPI
+50418,1147,2024-04-30,Cancelled,Credit Card
+50419,1043,2025-10-01,Delivered,UPI
+50420,1482,2025-01-11,Delivered,Wallet
+50421,1135,2024-12-31,Delivered,UPI
+50422,1032,2025-12-18,Cancelled,Debit Card
+50423,1298,2025-11-18,Delivered,Credit Card
+50424,1228,2025-11-07,Delivered,Net Banking
+50425,1348,2025-10-15,Delivered,UPI
+50426,1175,2025-10-15,Delivered,Credit Card
+50427,1470,2025-04-14,Delivered,Wallet
+50428,1204,2024-12-18,Cancelled,Credit Card
+50429,1497,2024-08-20,Delivered,Credit Card
+50430,1405,2025-10-29,Delivered,UPI
+50431,1296,2025-04-26,Delivered,Net Banking
+50432,1063,2024-03-22,Processing,Debit Card
+50433,1291,2025-06-14,Delivered,Wallet
+50434,1056,2025-05-10,Delivered,Cash
+50435,1327,2024-09-17,Delivered,UPI
+50436,1437,2024-02-20,Delivered,Net Banking
+50437,1405,2024-01-20,Processing,UPI
+50438,1333,2025-04-16,Delivered,Net Banking
+50439,1296,2025-02-10,Delivered,UPI
+50440,1300,2024-05-17,Delivered,Net Banking
+50441,1130,2024-08-24,Shipped,UPI
+50442,1274,2024-04-06,Delivered,Net Banking
+50443,1458,2025-07-03,Shipped,UPI
+50444,1078,2024-08-17,Delivered,Credit Card
+50445,1048,2024-09-27,Delivered,Net Banking
+50446,1155,2024-12-08,Shipped,UPI
+50447,1021,2025-08-17,Shipped,Credit Card
+50448,1016,2025-07-23,Cancelled,Debit Card
+50449,1126,2024-09-22,Shipped,Cash
+50450,1300,2024-09-15,Processing,Debit Card
+50451,1261,2024-09-22,Delivered,UPI
+50452,1291,2025-11-25,Delivered,Credit Card
+50453,1292,2024-07-20,Delivered,UPI
+50454,1032,2025-07-01,Delivered,UPI
+50455,1039,2024-03-12,Delivered,Debit Card
+50456,1303,2024-06-05,Delivered,Credit Card
+50457,1113,2024-10-14,Delivered,UPI
+50458,1205,2024-12-12,Delivered,Cash
+50459,1055,2025-03-03,Delivered,UPI
+50460,1478,2024-08-11,Delivered,Credit Card
+50461,1428,2024-06-20,Delivered,Wallet
+50462,1026,2024-07-12,Delivered,UPI
+50463,1099,2025-12-31,Delivered,UPI
+50464,1446,2025-04-22,Shipped,Credit Card
+50465,1198,2024-02-12,Delivered,Debit Card
+50466,1498,2025-11-26,Delivered,Debit Card
+50467,1222,2024-03-14,Delivered,Wallet
+50468,1028,2024-10-09,Delivered,Credit Card
+50469,1237,2024-05-08,Processing,UPI
+50470,1418,2025-01-20,Cancelled,Wallet
+50471,1165,2025-05-06,Delivered,UPI
+50472,1007,2025-09-19,Processing,UPI
+50473,1359,2024-04-08,Delivered,UPI
+50474,1209,2024-09-19,Delivered,Debit Card
+50475,1359,2025-03-15,Delivered,Credit Card
+50476,1115,2025-08-11,Cancelled,Credit Card
+50477,1390,2024-02-01,Delivered,Debit Card
+50478,1126,2024-02-10,Shipped,UPI
+50479,1069,2025-05-09,Delivered,Credit Card
+50480,1365,2024-02-26,Delivered,UPI
+50481,1102,2025-11-16,Delivered,Debit Card
+50482,1258,2024-01-14,Delivered,UPI
+50483,1140,2025-06-13,Delivered,UPI
+50484,1052,2025-05-13,Delivered,UPI
+50485,1429,2025-05-31,Processing,Wallet
+50486,1432,2025-04-29,Shipped,Debit Card
+50487,1360,2025-12-11,Delivered,UPI
+50488,1335,2024-04-06,Shipped,UPI
+50489,1249,2025-06-28,Cancelled,Wallet
+50490,1218,2025-02-23,Cancelled,UPI
+50491,1090,2024-08-25,Processing,UPI
+50492,1105,2024-04-11,Processing,Net Banking
+50493,1381,2024-11-30,Shipped,Wallet
+50494,1157,2025-12-21,Delivered,Debit Card
+50495,1268,2025-01-07,Processing,UPI
+50496,1053,2024-09-11,Delivered,Net Banking
+50497,1056,2025-03-24,Delivered,UPI
+50498,1320,2025-03-21,Delivered,UPI
+50499,1324,2025-03-31,Delivered,Credit Card
+50500,1254,2024-05-13,Cancelled,Debit Card
+50501,1116,2024-08-30,Shipped,UPI
+50502,1005,2025-12-04,Delivered,Credit Card
+50503,1058,2025-10-06,Delivered,Debit Card
+50504,1447,2025-06-13,Delivered,Cash
+50505,1326,2025-05-17,Delivered,Credit Card
+50506,1212,2025-11-26,Shipped,Wallet
+50507,1388,2024-02-16,Processing,Credit Card
+50508,1267,2025-10-13,Delivered,Credit Card
+50509,1115,2025-04-06,Processing,UPI
+50510,1382,2024-08-02,Delivered,Credit Card
+50511,1224,2025-02-13,Delivered,UPI
+50512,1347,2025-10-03,Delivered,Credit Card
+50513,1398,2024-04-27,Delivered,Debit Card
+50514,1234,2024-11-30,Delivered,Net Banking
+50515,1048,2024-05-22,Processing,Debit Card
+50516,1483,2024-04-21,Delivered,Credit Card
+50517,1220,2025-07-01,Processing,Credit Card
+50518,1128,2024-08-11,Returned,Cash
+50519,1206,2025-01-20,Shipped,Net Banking
+50520,1474,2024-07-13,Delivered,Debit Card
+50521,1226,2025-10-29,Delivered,Credit Card
+50522,1206,2025-05-23,Delivered,UPI
+50523,1148,2025-04-16,Delivered,UPI
+50524,1003,2024-06-12,Delivered,UPI
+50525,1201,2024-05-09,Delivered,UPI
+50526,1065,2025-08-11,Delivered,Credit Card
+50527,1378,2024-12-04,Delivered,UPI
+50528,1039,2024-07-28,Delivered,Credit Card
+50529,1048,2025-03-30,Delivered,UPI
+50530,1310,2025-12-05,Delivered,UPI
+50531,1332,2024-01-28,Delivered,UPI
+50532,1025,2024-05-24,Delivered,Cash
+50533,1412,2025-07-27,Shipped,UPI
+50534,1076,2024-05-30,Shipped,Credit Card
+50535,1157,2024-07-13,Returned,Cash
+50536,1067,2024-01-09,Delivered,Debit Card
+50537,1161,2025-03-10,Returned,UPI
+50538,1450,2024-06-06,Delivered,Credit Card
+50539,1199,2024-09-01,Shipped,UPI
+50540,1270,2024-02-12,Delivered,UPI
+50541,1281,2025-08-05,Delivered,Debit Card
+50542,1129,2025-06-29,Delivered,Cash
+50543,1403,2024-03-12,Delivered,Net Banking
+50544,1379,2024-10-22,Shipped,Credit Card
+50545,1147,2025-05-26,Delivered,Wallet
+50546,1298,2025-05-09,Shipped,Net Banking
+50547,1181,2025-04-28,Delivered,Wallet
+50548,1070,2024-09-29,Delivered,UPI
+50549,1234,2024-07-22,Delivered,Debit Card
+50550,1311,2024-05-11,Processing,Net Banking
+50551,1399,2024-09-17,Processing,UPI
+50552,1150,2025-02-09,Cancelled,Credit Card
+50553,1227,2024-09-14,Delivered,UPI
+50554,1245,2025-12-22,Delivered,Wallet
+50555,1280,2024-10-15,Delivered,Wallet
+50556,1380,2024-07-06,Delivered,Debit Card
+50557,1172,2025-06-23,Delivered,Wallet
+50558,1377,2024-05-13,Delivered,Wallet
+50559,1003,2025-10-12,Delivered,UPI
+50560,1145,2025-07-17,Delivered,UPI
+50561,1229,2024-06-09,Delivered,UPI
+50562,1044,2025-12-14,Delivered,Credit Card
+50563,1375,2024-07-11,Processing,UPI
+50564,1213,2025-11-04,Delivered,Net Banking
+50565,1436,2024-11-10,Delivered,UPI
+50566,1243,2024-08-10,Delivered,Credit Card
+50567,1075,2024-03-31,Shipped,UPI
+50568,1357,2025-01-03,Delivered,Credit Card
+50569,1122,2025-09-15,Delivered,Net Banking
+50570,1057,2025-07-13,Delivered,Credit Card
+50571,1071,2025-09-01,Delivered,Credit Card
+50572,1270,2025-06-12,Processing,Cash
+50573,1062,2025-12-05,Delivered,Wallet
+50574,1339,2025-06-16,Delivered,Credit Card
+50575,1447,2025-03-15,Delivered,Credit Card
+50576,1329,2024-02-11,Delivered,Wallet
+50577,1208,2024-02-07,Delivered,Credit Card
+50578,1215,2025-02-28,Delivered,UPI
+50579,1353,2025-03-13,Shipped,Wallet
+50580,1438,2025-09-30,Delivered,UPI
+50581,1484,2024-08-07,Delivered,Cash
+50582,1036,2025-07-01,Delivered,Net Banking
+50583,1234,2024-09-09,Delivered,UPI
+50584,1262,2024-02-09,Delivered,UPI
+50585,1093,2025-05-01,Delivered,Cash
+50586,1393,2025-06-15,Delivered,Cash
+50587,1365,2025-04-18,Cancelled,Cash
+50588,1168,2024-09-16,Shipped,Credit Card
+50589,1204,2025-04-04,Delivered,Wallet
+50590,1465,2024-03-09,Delivered,UPI
+50591,1036,2024-10-09,Delivered,Debit Card
+50592,1223,2025-12-17,Delivered,UPI
+50593,1313,2025-12-16,Delivered,Debit Card
+50594,1077,2025-02-21,Delivered,Cash
+50595,1464,2025-08-09,Delivered,Net Banking
+50596,1149,2025-10-21,Cancelled,UPI
+50597,1242,2024-08-16,Delivered,UPI
+50598,1100,2025-05-15,Delivered,Debit Card
+50599,1241,2025-05-04,Returned,Debit Card
+50600,1047,2025-10-15,Shipped,Cash
+50601,1277,2025-01-25,Delivered,UPI
+50602,1442,2024-01-29,Cancelled,UPI
+50603,1354,2025-06-01,Shipped,UPI
+50604,1021,2025-02-20,Delivered,UPI
+50605,1308,2025-12-15,Delivered,Credit Card
+50606,1018,2024-09-07,Delivered,Wallet
+50607,1056,2025-02-05,Processing,Wallet
+50608,1105,2024-03-22,Shipped,Credit Card
+50609,1493,2025-12-11,Delivered,Cash
+50610,1002,2025-12-25,Delivered,UPI
+50611,1451,2024-05-24,Processing,Debit Card
+50612,1306,2024-04-05,Delivered,Debit Card
+50613,1395,2024-01-31,Delivered,Net Banking
+50614,1465,2025-05-11,Delivered,Credit Card
+50615,1037,2024-05-24,Delivered,Debit Card
+50616,1204,2024-04-10,Processing,UPI
+50617,1199,2025-10-12,Delivered,Debit Card
+50618,1081,2024-06-16,Cancelled,UPI
+50619,1499,2025-09-08,Delivered,Net Banking
+50620,1274,2024-02-06,Delivered,UPI
+50621,1155,2024-03-17,Delivered,Debit Card
+50622,1120,2025-11-06,Delivered,Cash
+50623,1237,2024-04-10,Delivered,UPI
+50624,1071,2025-03-29,Delivered,Credit Card
+50625,1032,2024-01-01,Processing,Credit Card
+50626,1091,2024-04-13,Delivered,Credit Card
+50627,1254,2025-05-27,Shipped,Debit Card
+50628,1018,2025-06-20,Delivered,Debit Card
+50629,1167,2024-11-07,Delivered,Credit Card
+50630,1179,2024-04-12,Processing,Wallet
+50631,1409,2025-08-14,Delivered,Credit Card
+50632,1339,2025-09-18,Cancelled,UPI
+50633,1092,2025-11-15,Shipped,Debit Card
+50634,1398,2024-02-29,Delivered,UPI
+50635,1162,2024-12-14,Delivered,UPI
+50636,1209,2025-03-10,Delivered,Debit Card
+50637,1448,2024-03-26,Delivered,Debit Card
+50638,1087,2024-01-06,Delivered,UPI
+50639,1226,2025-10-31,Delivered,Cash
+50640,1492,2024-04-30,Delivered,UPI
+50641,1208,2025-06-28,Delivered,Credit Card
+50642,1413,2024-12-05,Shipped,UPI
+50643,1266,2024-04-21,Delivered,UPI
+50644,1006,2024-08-25,Delivered,Wallet
+50645,1338,2025-05-31,Delivered,Debit Card
+50646,1187,2025-07-15,Delivered,UPI
+50647,1188,2025-12-20,Shipped,Wallet
+50648,1012,2024-05-29,Delivered,UPI
+50649,1252,2025-09-22,Shipped,UPI
+50650,1012,2025-02-27,Delivered,Debit Card
+50651,1409,2025-07-20,Delivered,UPI
+50652,1425,2024-04-04,Delivered,Debit Card
+50653,1364,2025-11-17,Processing,Net Banking
+50654,1106,2024-01-26,Delivered,Cash
+50655,1295,2024-10-16,Delivered,UPI
+50656,1269,2024-07-06,Delivered,Net Banking
+50657,1386,2024-09-11,Cancelled,Cash
+50658,1288,2025-10-29,Delivered,Debit Card
+50659,1043,2024-01-31,Delivered,Wallet
+50660,1357,2024-06-15,Delivered,Credit Card
+50661,1233,2024-09-06,Delivered,Credit Card
+50662,1004,2025-02-10,Delivered,Credit Card
+50663,1106,2025-08-29,Delivered,Debit Card
+50664,1448,2024-06-21,Delivered,Debit Card
+50665,1203,2025-06-24,Delivered,UPI
+50666,1259,2024-03-16,Delivered,Debit Card
+50667,1294,2025-03-29,Delivered,UPI
+50668,1028,2024-08-27,Delivered,UPI
+50669,1212,2025-07-02,Delivered,Net Banking
+50670,1253,2025-01-29,Delivered,Net Banking
+50671,1302,2025-01-01,Delivered,UPI
+50672,1049,2024-10-14,Shipped,UPI
+50673,1157,2024-08-19,Shipped,UPI
+50674,1271,2025-12-24,Delivered,UPI
+50675,1369,2025-01-16,Delivered,Debit Card
+50676,1203,2024-10-04,Delivered,Wallet
+50677,1463,2025-09-18,Delivered,UPI
+50678,1158,2024-10-17,Delivered,Net Banking
+50679,1072,2025-09-21,Delivered,Credit Card
+50680,1388,2025-12-02,Delivered,Debit Card
+50681,1473,2024-02-22,Delivered,Debit Card
+50682,1064,2024-10-23,Shipped,UPI
+50683,1059,2024-07-12,Delivered,Net Banking
+50684,1040,2025-01-16,Delivered,Credit Card
+50685,1427,2025-10-28,Delivered,Debit Card
+50686,1453,2024-05-03,Delivered,UPI
+50687,1365,2024-08-08,Delivered,UPI
+50688,1035,2025-04-19,Returned,Credit Card
+50689,1024,2024-09-11,Shipped,Credit Card
+50690,1033,2025-10-31,Delivered,Debit Card
+50691,1060,2024-05-08,Delivered,Credit Card
+50692,1193,2024-12-14,Delivered,Cash
+50693,1234,2024-10-30,Delivered,Cash
+50694,1402,2025-05-07,Delivered,UPI
+50695,1479,2024-09-26,Delivered,Debit Card
+50696,1059,2025-05-03,Delivered,UPI
+50697,1213,2024-02-26,Delivered,UPI
+50698,1447,2025-07-09,Delivered,Debit Card
+50699,1203,2025-01-20,Delivered,Credit Card
+50700,1427,2024-11-01,Delivered,Cash
+50701,1182,2025-04-03,Delivered,UPI
+50702,1085,2024-09-08,Processing,Debit Card
+50703,1272,2025-12-25,Delivered,UPI
+50704,1004,2025-09-24,Delivered,UPI
+50705,1102,2024-09-16,Shipped,UPI
+50706,1122,2025-02-16,Delivered,Cash
+50707,1387,2024-04-03,Processing,Credit Card
+50708,1414,2024-09-16,Delivered,Cash
+50709,1082,2025-03-26,Delivered,Debit Card
+50710,1282,2024-07-20,Delivered,Credit Card
+50711,1487,2024-06-22,Delivered,UPI
+50712,1002,2025-03-05,Delivered,Net Banking
+50713,1094,2024-07-08,Processing,UPI
+50714,1103,2025-11-05,Shipped,Debit Card
+50715,1273,2025-04-13,Cancelled,Credit Card
+50716,1471,2024-02-13,Delivered,UPI
+50717,1272,2025-06-11,Delivered,Debit Card
+50718,1425,2025-05-02,Delivered,Wallet
+50719,1168,2024-06-17,Shipped,Credit Card
+50720,1430,2024-03-11,Processing,UPI
+50721,1337,2024-02-07,Delivered,Cash
+50722,1434,2025-04-16,Delivered,Debit Card
+50723,1273,2025-05-20,Delivered,UPI
+50724,1036,2025-11-28,Delivered,UPI
+50725,1156,2025-02-20,Delivered,Debit Card
+50726,1102,2025-08-14,Shipped,Wallet
+50727,1387,2024-03-22,Processing,UPI
+50728,1386,2025-08-29,Cancelled,UPI
+50729,1278,2025-11-06,Delivered,Debit Card
+50730,1233,2025-02-02,Processing,Net Banking
+50731,1341,2025-04-27,Delivered,Cash
+50732,1076,2024-06-23,Delivered,UPI
+50733,1033,2025-12-20,Delivered,Cash
+50734,1486,2025-01-27,Processing,UPI
+50735,1292,2024-07-25,Delivered,UPI
+50736,1189,2024-09-03,Delivered,Net Banking
+50737,1370,2025-12-26,Delivered,UPI
+50738,1493,2025-12-28,Delivered,UPI
+50739,1258,2024-06-28,Delivered,Cash
+50740,1243,2024-04-21,Delivered,Credit Card
+50741,1259,2025-01-27,Shipped,UPI
+50742,1485,2025-07-04,Delivered,Cash
+50743,1461,2024-11-17,Delivered,Credit Card
+50744,1024,2024-10-24,Delivered,Credit Card
+50745,1472,2025-12-01,Delivered,Net Banking
+50746,1176,2024-12-11,Delivered,UPI
+50747,1236,2025-02-28,Cancelled,Debit Card
+50748,1251,2024-11-01,Delivered,UPI
+50749,1115,2025-05-14,Shipped,Debit Card
+50750,1125,2024-07-19,Shipped,Net Banking
+50751,1012,2025-04-14,Delivered,Wallet
+50752,1277,2025-12-24,Delivered,Debit Card
+50753,1323,2024-10-12,Delivered,Cash
+50754,1399,2024-10-20,Delivered,Debit Card
+50755,1450,2024-08-19,Delivered,UPI
+50756,1382,2024-05-24,Returned,Debit Card
+50757,1279,2024-04-07,Delivered,Cash
+50758,1140,2025-10-05,Delivered,Credit Card
+50759,1125,2025-04-21,Delivered,Cash
+50760,1074,2024-08-31,Delivered,UPI
+50761,1184,2025-07-14,Delivered,Credit Card
+50762,1251,2025-02-23,Delivered,UPI
+50763,1454,2024-03-08,Delivered,Credit Card
+50764,1136,2024-03-25,Delivered,Cash
+50765,1145,2024-11-18,Delivered,UPI
+50766,1138,2024-03-09,Delivered,Debit Card
+50767,1359,2024-03-30,Delivered,UPI
+50768,1500,2024-02-04,Delivered,Debit Card
+50769,1072,2025-11-28,Delivered,UPI
+50770,1473,2025-08-07,Delivered,Cash
+50771,1194,2024-11-10,Cancelled,UPI
+50772,1348,2024-12-11,Processing,Credit Card
+50773,1148,2024-11-14,Shipped,Credit Card
+50774,1293,2024-06-29,Delivered,Cash
+50775,1290,2025-06-17,Delivered,Debit Card
+50776,1180,2025-12-19,Shipped,UPI
+50777,1173,2024-06-20,Processing,Debit Card
+50778,1197,2024-06-09,Delivered,UPI
+50779,1109,2024-04-10,Delivered,UPI
+50780,1314,2024-11-19,Delivered,UPI
+50781,1188,2025-01-20,Processing,UPI
+50782,1071,2025-03-23,Delivered,UPI
+50783,1113,2025-02-05,Cancelled,Debit Card
+50784,1100,2025-07-03,Delivered,Credit Card
+50785,1085,2024-10-22,Processing,UPI
+50786,1239,2024-01-14,Cancelled,UPI
+50787,1269,2024-04-30,Delivered,Wallet
+50788,1144,2024-09-03,Delivered,Credit Card
+50789,1065,2024-06-15,Delivered,UPI
+50790,1223,2025-02-27,Delivered,UPI
+50791,1225,2025-11-29,Delivered,Debit Card
+50792,1428,2024-11-19,Delivered,Credit Card
+50793,1335,2024-12-11,Shipped,UPI
+50794,1267,2024-10-01,Delivered,Net Banking
+50795,1454,2025-03-21,Processing,Debit Card
+50796,1500,2024-01-31,Delivered,Credit Card
+50797,1210,2025-07-17,Delivered,Wallet
+50798,1344,2025-05-09,Delivered,Cash
+50799,1214,2024-05-10,Delivered,UPI
+50800,1153,2025-08-01,Shipped,UPI
+50801,1106,2025-08-05,Delivered,UPI
+50802,1435,2025-06-14,Shipped,Credit Card
+50803,1212,2024-03-30,Shipped,Wallet
+50804,1460,2024-04-04,Processing,Wallet
+50805,1291,2024-09-01,Shipped,UPI
+50806,1455,2024-11-16,Delivered,Wallet
+50807,1391,2025-05-17,Delivered,UPI
+50808,1173,2025-12-11,Delivered,UPI
+50809,1079,2025-08-15,Shipped,UPI
+50810,1169,2024-04-13,Delivered,Wallet
+50811,1386,2025-11-24,Delivered,Cash
+50812,1365,2025-04-09,Delivered,UPI
+50813,1223,2025-07-18,Delivered,UPI
+50814,1028,2024-04-07,Delivered,Debit Card
+50815,1467,2024-05-19,Delivered,Credit Card
+50816,1376,2024-08-08,Delivered,Cash
+50817,1286,2025-12-27,Delivered,UPI
+50818,1249,2024-02-10,Delivered,Net Banking
+50819,1134,2025-03-09,Delivered,UPI
+50820,1153,2024-06-28,Shipped,UPI
+50821,1076,2024-06-03,Delivered,Cash
+50822,1023,2025-09-07,Delivered,Cash
+50823,1039,2024-12-16,Shipped,Credit Card
+50824,1469,2025-08-01,Delivered,Credit Card
+50825,1361,2025-11-20,Delivered,UPI
+50826,1284,2025-10-02,Delivered,UPI
+50827,1271,2025-12-12,Delivered,Debit Card
+50828,1309,2024-08-14,Delivered,Cash
+50829,1162,2024-03-20,Delivered,UPI
+50830,1423,2025-11-04,Delivered,UPI
+50831,1393,2025-02-28,Delivered,UPI
+50832,1067,2025-03-04,Cancelled,UPI
+50833,1404,2025-08-06,Delivered,Cash
+50834,1174,2025-09-14,Delivered,Credit Card
+50835,1049,2025-03-07,Delivered,Credit Card
+50836,1249,2024-11-21,Processing,Credit Card
+50837,1125,2025-01-11,Delivered,Cash
+50838,1015,2025-03-10,Delivered,Net Banking
+50839,1448,2025-11-02,Shipped,Cash
+50840,1454,2025-10-17,Delivered,UPI
+50841,1191,2024-02-08,Delivered,Credit Card
+50842,1450,2025-07-04,Delivered,UPI
+50843,1110,2025-04-19,Returned,Debit Card
+50844,1334,2025-05-29,Delivered,Debit Card
+50845,1293,2025-11-15,Delivered,UPI
+50846,1270,2025-01-23,Delivered,UPI
+50847,1359,2025-06-25,Delivered,Credit Card
+50848,1075,2024-11-06,Shipped,UPI
+50849,1004,2024-10-16,Shipped,Cash
+50850,1166,2024-10-09,Delivered,Net Banking
+50851,1259,2025-01-09,Delivered,Net Banking
+50852,1461,2024-06-24,Delivered,Net Banking
+50853,1444,2024-02-06,Delivered,Net Banking
+50854,1280,2024-05-11,Delivered,UPI
+50855,1400,2024-06-19,Delivered,Wallet
+50856,1237,2024-02-07,Delivered,UPI
+50857,1467,2025-03-28,Delivered,Wallet
+50858,1475,2025-09-02,Delivered,Wallet
+50859,1328,2024-09-27,Delivered,Credit Card
+50860,1335,2025-07-15,Delivered,Credit Card
+50861,1449,2025-09-13,Delivered,UPI
+50862,1454,2024-01-04,Delivered,Credit Card
+50863,1066,2025-12-11,Delivered,Debit Card
+50864,1442,2025-07-13,Cancelled,UPI
+50865,1381,2025-05-16,Shipped,Cash
+50866,1179,2025-12-04,Cancelled,Cash
+50867,1386,2025-04-23,Delivered,Wallet
+50868,1123,2024-07-26,Delivered,Debit Card
+50869,1314,2024-11-04,Delivered,UPI
+50870,1366,2025-05-29,Delivered,Credit Card
+50871,1315,2024-08-01,Delivered,UPI
+50872,1500,2025-05-20,Shipped,UPI
+50873,1174,2024-07-06,Processing,Credit Card
+50874,1093,2025-11-24,Delivered,UPI
+50875,1355,2024-02-22,Delivered,Credit Card
+50876,1157,2025-11-18,Delivered,Debit Card
+50877,1066,2024-12-20,Delivered,Debit Card
+50878,1304,2024-01-30,Delivered,UPI
+50879,1481,2024-10-10,Delivered,Cash
+50880,1436,2025-10-05,Delivered,UPI
+50881,1467,2025-03-13,Delivered,Credit Card
+50882,1422,2024-03-21,Delivered,Debit Card
+50883,1296,2024-11-18,Delivered,Cash
+50884,1323,2025-07-04,Delivered,UPI
+50885,1027,2025-07-27,Delivered,UPI
+50886,1187,2025-05-08,Delivered,UPI
+50887,1033,2024-03-30,Delivered,Debit Card
+50888,1021,2024-06-30,Delivered,Cash
+50889,1311,2024-08-23,Cancelled,UPI
+50890,1251,2025-07-14,Returned,UPI
+50891,1346,2025-01-10,Shipped,Cash
+50892,1215,2024-07-16,Delivered,UPI
+50893,1264,2024-07-20,Delivered,Cash
+50894,1188,2025-09-18,Delivered,Credit Card
+50895,1184,2025-04-11,Processing,Wallet
+50896,1492,2024-10-14,Delivered,UPI
+50897,1335,2024-02-10,Delivered,Debit Card
+50898,1317,2024-05-19,Delivered,Debit Card
+50899,1439,2024-08-28,Delivered,UPI
+50900,1068,2025-04-20,Delivered,UPI
+50901,1399,2025-04-14,Cancelled,Credit Card
+50902,1261,2025-09-13,Delivered,UPI
+50903,1254,2025-07-24,Delivered,Debit Card
+50904,1277,2025-10-04,Delivered,Debit Card
+50905,1444,2024-12-07,Delivered,UPI
+50906,1056,2024-08-07,Shipped,Credit Card
+50907,1283,2024-10-13,Delivered,Cash
+50908,1013,2024-01-09,Returned,Wallet
+50909,1102,2025-07-14,Delivered,UPI
+50910,1153,2025-01-15,Delivered,UPI
+50911,1467,2024-02-06,Delivered,Wallet
+50912,1026,2024-10-30,Delivered,UPI
+50913,1105,2024-01-21,Delivered,UPI
+50914,1075,2024-05-24,Delivered,Credit Card
+50915,1211,2025-12-28,Delivered,UPI
+50916,1321,2024-01-10,Delivered,Debit Card
+50917,1266,2025-10-27,Shipped,Debit Card
+50918,1284,2024-05-19,Delivered,UPI
+50919,1199,2025-07-04,Delivered,UPI
+50920,1384,2024-10-24,Shipped,Net Banking
+50921,1222,2024-05-12,Delivered,UPI
+50922,1244,2025-06-23,Cancelled,Credit Card
+50923,1362,2024-12-08,Delivered,UPI
+50924,1394,2025-05-23,Delivered,Credit Card
+50925,1168,2025-01-11,Returned,UPI
+50926,1323,2024-10-23,Processing,Cash
+50927,1230,2024-12-12,Delivered,UPI
+50928,1038,2024-11-21,Delivered,Net Banking
+50929,1207,2024-12-10,Processing,UPI
+50930,1462,2025-11-01,Delivered,Debit Card
+50931,1292,2025-09-03,Shipped,UPI
+50932,1026,2025-06-28,Delivered,UPI
+50933,1067,2025-04-10,Delivered,Credit Card
+50934,1400,2025-01-07,Delivered,Net Banking
+50935,1278,2024-10-23,Shipped,Credit Card
+50936,1406,2025-09-27,Processing,UPI
+50937,1494,2025-04-25,Delivered,Net Banking
+50938,1142,2024-04-25,Delivered,Credit Card
+50939,1385,2025-04-18,Delivered,Credit Card
+50940,1253,2024-02-12,Delivered,Debit Card
+50941,1489,2024-09-25,Delivered,UPI
+50942,1121,2025-10-06,Shipped,Credit Card
+50943,1005,2025-03-16,Delivered,Credit Card
+50944,1294,2024-04-24,Delivered,Credit Card
+50945,1451,2025-10-18,Delivered,Credit Card
+50946,1096,2025-04-08,Cancelled,UPI
+50947,1157,2025-06-18,Cancelled,UPI
+50948,1385,2024-08-04,Delivered,Credit Card
+50949,1164,2024-02-07,Returned,UPI
+50950,1164,2025-02-15,Delivered,Cash
+50951,1351,2024-04-01,Delivered,UPI
+50952,1113,2025-05-24,Delivered,Cash
+50953,1312,2024-08-01,Delivered,Cash
+50954,1362,2024-04-03,Processing,UPI
+50955,1253,2025-08-03,Shipped,UPI
+50956,1348,2025-01-11,Delivered,Credit Card
+50957,1312,2024-04-10,Delivered,UPI
+50958,1481,2025-07-03,Delivered,Debit Card
+50959,1086,2024-10-19,Delivered,UPI
+50960,1193,2024-12-13,Delivered,Debit Card
+50961,1185,2024-06-08,Delivered,UPI
+50962,1027,2025-06-03,Processing,Cash
+50963,1405,2025-08-31,Cancelled,Wallet
+50964,1347,2025-07-28,Delivered,Wallet
+50965,1452,2025-05-11,Processing,Debit Card
+50966,1413,2024-04-09,Shipped,Credit Card
+50967,1422,2024-03-25,Delivered,Credit Card
+50968,1340,2025-02-18,Processing,Cash
+50969,1120,2024-09-14,Delivered,Cash
+50970,1220,2025-08-26,Processing,Wallet
+50971,1211,2025-04-01,Delivered,UPI
+50972,1367,2024-11-14,Delivered,Debit Card
+50973,1050,2025-06-17,Delivered,UPI
+50974,1484,2024-03-18,Shipped,Cash
+50975,1292,2025-10-26,Delivered,Net Banking
+50976,1053,2024-06-26,Delivered,Credit Card
+50977,1222,2024-08-23,Shipped,Cash
+50978,1479,2025-04-18,Processing,Cash
+50979,1179,2025-10-27,Cancelled,Credit Card
+50980,1130,2024-03-15,Delivered,Debit Card
+50981,1360,2024-12-07,Delivered,UPI
+50982,1156,2024-11-23,Delivered,UPI
+50983,1085,2024-07-20,Processing,Debit Card
+50984,1171,2025-08-02,Delivered,UPI
+50985,1377,2025-07-08,Delivered,Net Banking
+50986,1470,2025-03-31,Delivered,Credit Card
+50987,1480,2025-05-24,Cancelled,Debit Card
+50988,1481,2025-02-15,Delivered,Debit Card
+50989,1230,2024-11-21,Returned,Net Banking
+50990,1461,2024-06-07,Delivered,UPI
+50991,1412,2024-09-15,Delivered,Debit Card
+50992,1175,2025-01-03,Processing,Wallet
+50993,1079,2025-03-27,Delivered,Cash
+50994,1300,2024-04-09,Returned,UPI
+50995,1147,2025-05-24,Delivered,UPI
+50996,1064,2025-07-15,Delivered,Debit Card
+50997,1038,2025-12-30,Delivered,UPI
+50998,1130,2024-07-01,Delivered,Cash
+50999,1500,2025-01-17,Delivered,Debit Card
+51000,1064,2024-09-02,Returned,UPI
+51001,1145,2024-07-26,Delivered,UPI
+51002,1364,2025-06-28,Shipped,Cash
+51003,1197,2025-12-15,Delivered,Credit Card
+51004,1406,2024-05-18,Delivered,Net Banking
+51005,1173,2024-04-07,Delivered,UPI
+51006,1453,2025-04-16,Shipped,UPI
+51007,1008,2024-01-03,Delivered,Debit Card
+51008,1153,2025-06-26,Delivered,UPI
+51009,1041,2025-08-24,Delivered,Credit Card
+51010,1107,2024-08-28,Delivered,Credit Card
+51011,1269,2024-12-11,Delivered,Cash
+51012,1210,2024-03-15,Delivered,UPI
+51013,1328,2025-06-11,Delivered,Credit Card
+51014,1093,2025-07-19,Delivered,UPI
+51015,1205,2025-02-25,Delivered,Credit Card
+51016,1024,2024-07-18,Delivered,UPI
+51017,1413,2025-12-25,Delivered,UPI
+51018,1202,2025-04-04,Delivered,UPI
+51019,1067,2025-12-12,Delivered,UPI
+51020,1376,2025-09-08,Delivered,Wallet
+51021,1006,2024-01-02,Delivered,Cash
+51022,1243,2024-05-14,Delivered,UPI
+51023,1138,2025-03-20,Delivered,Debit Card
+51024,1341,2025-06-10,Processing,Credit Card
+51025,1338,2025-10-07,Delivered,UPI
+51026,1471,2024-08-10,Delivered,Cash
+51027,1222,2024-05-25,Delivered,UPI
+51028,1010,2024-10-05,Delivered,Debit Card
+51029,1470,2024-11-18,Delivered,UPI
+51030,1017,2024-01-27,Shipped,Debit Card
+51031,1173,2025-03-02,Delivered,Credit Card
+51032,1414,2025-02-17,Shipped,UPI
+51033,1280,2024-10-15,Delivered,Credit Card
+51034,1098,2024-04-09,Returned,Debit Card
+51035,1111,2025-06-13,Delivered,Cash
+51036,1449,2025-01-13,Delivered,Cash
+51037,1327,2025-09-13,Shipped,Debit Card
+51038,1057,2024-07-23,Delivered,Cash
+51039,1493,2024-12-23,Delivered,Credit Card
+51040,1168,2025-04-15,Delivered,UPI
+51041,1133,2024-01-27,Delivered,UPI
+51042,1042,2024-04-12,Delivered,Credit Card
+51043,1454,2024-04-28,Delivered,Wallet
+51044,1352,2024-01-17,Delivered,UPI
+51045,1178,2025-11-13,Delivered,UPI
+51046,1463,2024-05-28,Delivered,Cash
+51047,1165,2025-02-01,Delivered,Net Banking
+51048,1145,2025-05-13,Returned,UPI
+51049,1384,2024-03-19,Delivered,Cash
+51050,1434,2024-01-17,Delivered,UPI
+51051,1055,2025-12-09,Delivered,Credit Card
+51052,1042,2025-03-13,Delivered,Cash
+51053,1110,2025-01-30,Delivered,Credit Card
+51054,1108,2024-12-03,Delivered,Cash
+51055,1237,2024-10-23,Delivered,Cash
+51056,1318,2025-03-26,Delivered,Wallet
+51057,1095,2025-12-17,Delivered,UPI
+51058,1280,2024-07-02,Delivered,Wallet
+51059,1247,2024-09-22,Delivered,Wallet
+51060,1337,2024-06-27,Delivered,Cash
+51061,1451,2025-03-16,Delivered,UPI
+51062,1098,2025-03-16,Cancelled,Credit Card
+51063,1220,2024-07-25,Delivered,Credit Card
+51064,1131,2025-01-31,Delivered,Cash
+51065,1017,2025-07-20,Cancelled,UPI
+51066,1057,2024-05-12,Delivered,UPI
+51067,1437,2024-08-13,Delivered,Debit Card
+51068,1363,2024-11-29,Processing,Credit Card
+51069,1361,2024-06-06,Delivered,Net Banking
+51070,1411,2024-04-26,Delivered,Credit Card
+51071,1035,2025-10-02,Delivered,UPI
+51072,1151,2025-02-22,Cancelled,Debit Card
+51073,1178,2025-09-10,Delivered,UPI
+51074,1268,2024-09-01,Delivered,Debit Card
+51075,1387,2025-08-07,Delivered,UPI
+51076,1124,2025-07-15,Cancelled,Debit Card
+51077,1299,2025-06-14,Delivered,Net Banking
+51078,1014,2025-07-28,Cancelled,Cash
+51079,1080,2024-04-06,Delivered,UPI
+51080,1184,2025-09-08,Delivered,Debit Card
+51081,1051,2025-06-01,Delivered,Debit Card
+51082,1260,2025-08-15,Delivered,Debit Card
+51083,1232,2025-03-25,Delivered,Credit Card
+51084,1307,2025-06-10,Delivered,UPI
+51085,1241,2025-05-01,Delivered,Debit Card
+51086,1155,2025-08-04,Delivered,Net Banking
+51087,1448,2024-10-29,Delivered,Credit Card
+51088,1323,2025-06-18,Delivered,Net Banking
+51089,1415,2024-09-06,Delivered,Credit Card
+51090,1474,2025-10-16,Delivered,Cash
+51091,1160,2025-04-05,Delivered,Cash
+51092,1452,2025-09-11,Delivered,Debit Card
+51093,1340,2024-07-01,Delivered,Wallet
+51094,1455,2024-11-27,Delivered,Credit Card
+51095,1436,2025-03-07,Cancelled,Credit Card
+51096,1422,2025-05-26,Shipped,UPI
+51097,1198,2024-07-29,Delivered,UPI
+51098,1463,2024-04-09,Cancelled,Cash
+51099,1368,2024-08-10,Delivered,UPI
+51100,1375,2024-02-25,Delivered,Cash
+51101,1068,2025-08-27,Shipped,UPI
+51102,1397,2024-11-14,Delivered,UPI
+51103,1058,2025-02-24,Cancelled,UPI
+51104,1291,2024-05-14,Processing,Wallet
+51105,1268,2024-11-01,Delivered,UPI
+51106,1102,2025-08-04,Delivered,UPI
+51107,1159,2025-04-11,Cancelled,Debit Card
+51108,1311,2025-01-20,Delivered,UPI
+51109,1487,2025-11-11,Delivered,Cash
+51110,1028,2024-08-09,Processing,Wallet
+51111,1117,2025-10-12,Returned,Cash
+51112,1342,2025-09-02,Processing,Wallet
+51113,1359,2025-09-23,Delivered,Cash
+51114,1484,2025-12-17,Delivered,Wallet
+51115,1087,2025-06-20,Shipped,Wallet
+51116,1482,2024-02-06,Delivered,Wallet
+51117,1313,2025-12-23,Shipped,Wallet
+51118,1154,2024-01-28,Returned,Credit Card
+51119,1222,2025-12-18,Delivered,Cash
+51120,1484,2025-10-14,Processing,Credit Card
+51121,1471,2024-12-30,Processing,UPI
+51122,1148,2025-09-06,Delivered,UPI
+51123,1337,2024-09-12,Delivered,Wallet
+51124,1034,2024-11-08,Delivered,UPI
+51125,1327,2025-06-16,Delivered,Credit Card
+51126,1283,2025-02-05,Delivered,Wallet
+51127,1384,2024-11-12,Delivered,UPI
+51128,1188,2024-06-12,Processing,UPI
+51129,1150,2025-02-05,Delivered,UPI
+51130,1009,2025-09-06,Delivered,UPI
+51131,1346,2024-10-16,Delivered,UPI
+51132,1246,2025-04-14,Delivered,Cash
+51133,1311,2025-05-31,Returned,UPI
+51134,1121,2024-06-13,Delivered,Debit Card
+51135,1296,2024-07-13,Delivered,Net Banking
+51136,1162,2024-02-06,Shipped,UPI
+51137,1288,2025-04-30,Delivered,Debit Card
+51138,1412,2025-10-10,Delivered,UPI
+51139,1213,2024-08-05,Delivered,UPI
+51140,1379,2024-06-18,Delivered,UPI
+51141,1175,2025-02-27,Delivered,Credit Card
+51142,1342,2025-03-07,Delivered,UPI
+51143,1477,2025-05-02,Shipped,Wallet
+51144,1044,2025-11-22,Cancelled,Wallet
+51145,1436,2025-11-21,Delivered,UPI
+51146,1127,2025-12-14,Delivered,Credit Card
+51147,1441,2025-11-08,Delivered,Credit Card
+51148,1270,2024-10-11,Delivered,UPI
+51149,1146,2025-12-01,Delivered,UPI
+51150,1264,2025-07-18,Delivered,Debit Card
+51151,1459,2025-10-21,Delivered,UPI
+51152,1171,2024-06-28,Delivered,UPI
+51153,1134,2025-01-23,Processing,Debit Card
+51154,1229,2024-01-04,Delivered,Credit Card
+51155,1100,2025-09-24,Delivered,UPI
+51156,1004,2025-11-05,Delivered,Cash
+51157,1251,2024-03-16,Delivered,Credit Card
+51158,1494,2025-03-01,Delivered,Cash
+51159,1436,2025-05-10,Processing,UPI
+51160,1419,2024-07-28,Delivered,UPI
+51161,1304,2024-11-22,Delivered,UPI
+51162,1196,2024-07-20,Shipped,Wallet
+51163,1040,2025-09-07,Delivered,Credit Card
+51164,1323,2024-09-21,Returned,Net Banking
+51165,1318,2025-02-27,Delivered,UPI
+51166,1412,2024-04-10,Delivered,Debit Card
+51167,1206,2025-01-21,Delivered,Cash
+51168,1136,2024-03-05,Shipped,UPI
+51169,1350,2025-11-20,Delivered,UPI
+51170,1113,2025-12-24,Delivered,Debit Card
+51171,1370,2025-04-09,Delivered,Wallet
+51172,1407,2025-06-29,Delivered,Debit Card
+51173,1269,2025-06-26,Delivered,UPI
+51174,1349,2025-03-15,Delivered,Debit Card
+51175,1411,2025-09-16,Shipped,UPI
+51176,1241,2024-08-19,Delivered,Debit Card
+51177,1428,2025-07-24,Processing,Net Banking
+51178,1043,2024-01-23,Processing,Wallet
+51179,1163,2024-02-12,Shipped,UPI
+51180,1453,2024-09-28,Delivered,UPI
+51181,1268,2024-03-14,Delivered,Debit Card
+51182,1107,2024-04-29,Delivered,UPI
+51183,1114,2025-01-29,Delivered,Debit Card
+51184,1353,2025-02-08,Delivered,Credit Card
+51185,1067,2024-07-28,Delivered,Debit Card
+51186,1252,2025-08-23,Delivered,UPI
+51187,1443,2024-01-18,Returned,Debit Card
+51188,1022,2025-09-18,Delivered,Debit Card
+51189,1484,2025-11-09,Processing,Credit Card
+51190,1495,2024-02-22,Delivered,Credit Card
+51191,1421,2025-01-05,Cancelled,UPI
+51192,1095,2024-05-04,Delivered,Credit Card
+51193,1343,2024-07-16,Delivered,Net Banking
+51194,1328,2025-07-05,Delivered,Credit Card
+51195,1476,2024-02-02,Delivered,Credit Card
+51196,1478,2024-10-16,Delivered,UPI
+51197,1409,2024-03-03,Returned,Credit Card
+51198,1351,2024-10-21,Processing,Cash
+51199,1332,2024-08-09,Delivered,Wallet
+51200,1216,2024-04-05,Delivered,UPI
+51201,1243,2025-12-30,Delivered,UPI
+51202,1261,2024-11-11,Cancelled,Debit Card
+51203,1075,2024-04-06,Delivered,Debit Card
+51204,1217,2024-02-07,Processing,UPI
+51205,1368,2025-02-14,Delivered,Debit Card
+51206,1383,2024-05-29,Delivered,UPI
+51207,1069,2024-03-09,Delivered,Credit Card
+51208,1359,2024-04-07,Delivered,Debit Card
+51209,1264,2025-01-13,Delivered,Debit Card
+51210,1427,2025-12-03,Processing,Net Banking
+51211,1260,2024-03-21,Delivered,Debit Card
+51212,1024,2025-11-16,Delivered,Cash
+51213,1209,2024-05-27,Processing,Debit Card
+51214,1146,2024-01-02,Cancelled,UPI
+51215,1126,2024-05-16,Delivered,UPI
+51216,1198,2025-05-09,Delivered,Debit Card
+51217,1155,2025-03-29,Delivered,UPI
+51218,1129,2025-10-24,Delivered,UPI
+51219,1393,2024-02-14,Delivered,UPI
+51220,1125,2024-01-08,Delivered,Debit Card
+51221,1172,2024-04-10,Delivered,Debit Card
+51222,1048,2025-06-19,Delivered,UPI
+51223,1012,2025-07-15,Processing,UPI
+51224,1296,2024-03-21,Shipped,UPI
+51225,1428,2025-04-21,Shipped,UPI
+51226,1271,2025-07-07,Delivered,Net Banking
+51227,1103,2025-02-02,Shipped,Credit Card
+51228,1002,2024-08-22,Delivered,Net Banking
+51229,1341,2024-06-22,Returned,Credit Card
+51230,1470,2025-04-25,Delivered,Net Banking
+51231,1495,2025-08-01,Delivered,UPI
+51232,1064,2025-04-08,Processing,Credit Card
+51233,1355,2025-02-01,Delivered,Wallet
+51234,1093,2025-04-07,Delivered,UPI
+51235,1492,2025-07-14,Delivered,Wallet
+51236,1425,2025-02-12,Delivered,UPI
+51237,1305,2024-08-25,Shipped,Credit Card
+51238,1031,2025-12-16,Delivered,Credit Card
+51239,1402,2025-07-21,Returned,UPI
+51240,1037,2024-11-23,Cancelled,Cash
+51241,1308,2025-12-04,Returned,UPI
+51242,1388,2025-07-24,Processing,UPI
+51243,1283,2025-04-05,Delivered,Cash
+51244,1067,2025-01-28,Delivered,UPI
+51245,1136,2025-11-26,Delivered,UPI
+51246,1285,2025-03-16,Delivered,UPI
+51247,1223,2025-08-01,Delivered,Credit Card
+51248,1140,2025-08-29,Delivered,Credit Card
+51249,1137,2025-10-09,Delivered,Debit Card
+51250,1298,2025-10-19,Processing,Debit Card
+51251,1222,2024-07-08,Delivered,UPI
+51252,1133,2025-04-09,Delivered,Debit Card
+51253,1364,2025-08-19,Delivered,UPI
+51254,1402,2025-02-25,Delivered,Debit Card
+51255,1184,2025-10-19,Delivered,UPI
+51256,1164,2025-09-08,Delivered,Wallet
+51257,1308,2024-09-01,Delivered,Cash
+51258,1436,2025-08-07,Delivered,Wallet
+51259,1324,2024-10-31,Delivered,Credit Card
+51260,1445,2024-11-24,Shipped,Credit Card
+51261,1302,2025-08-08,Shipped,Wallet
+51262,1170,2024-04-21,Delivered,UPI
+51263,1437,2024-07-06,Delivered,Cash
+51264,1066,2025-08-30,Delivered,Credit Card
+51265,1279,2024-04-04,Delivered,UPI
+51266,1180,2024-10-31,Delivered,Cash
+51267,1073,2025-06-24,Processing,Credit Card
+51268,1260,2025-12-15,Delivered,UPI
+51269,1462,2024-04-28,Delivered,UPI
+51270,1485,2024-06-24,Processing,UPI
+51271,1046,2025-10-11,Delivered,Wallet
+51272,1405,2024-10-10,Shipped,Credit Card
+51273,1152,2024-06-21,Delivered,Credit Card
+51274,1425,2025-05-02,Delivered,Credit Card
+51275,1078,2025-06-17,Delivered,Debit Card
+51276,1113,2024-10-04,Delivered,UPI
+51277,1055,2025-04-26,Delivered,UPI
+51278,1105,2024-03-27,Processing,Debit Card
+51279,1281,2024-01-22,Delivered,UPI
+51280,1208,2024-01-01,Delivered,Debit Card
+51281,1217,2024-06-19,Delivered,Credit Card
+51282,1017,2025-12-13,Delivered,UPI
+51283,1003,2025-03-06,Delivered,UPI
+51284,1060,2024-06-07,Delivered,Credit Card
+51285,1187,2024-07-17,Delivered,UPI
+51286,1415,2024-05-08,Shipped,Credit Card
+51287,1098,2024-06-22,Delivered,Cash
+51288,1285,2024-10-12,Delivered,Net Banking
+51289,1062,2025-02-11,Delivered,UPI
+51290,1461,2025-09-05,Delivered,Debit Card
+51291,1414,2024-10-11,Delivered,UPI
+51292,1399,2024-04-25,Processing,Cash
+51293,1011,2024-01-21,Processing,UPI
+51294,1308,2024-10-14,Returned,Debit Card
+51295,1087,2024-04-29,Delivered,UPI
+51296,1443,2025-03-24,Delivered,Debit Card
+51297,1352,2025-08-19,Cancelled,UPI
+51298,1113,2024-10-31,Delivered,Cash
+51299,1439,2024-10-23,Delivered,Credit Card
+51300,1326,2024-05-17,Cancelled,UPI
+51301,1299,2024-05-13,Cancelled,Wallet
+51302,1019,2024-04-05,Delivered,Debit Card
+51303,1493,2024-12-20,Processing,Cash
+51304,1029,2025-04-18,Delivered,UPI
+51305,1408,2024-07-15,Cancelled,UPI
+51306,1172,2025-03-01,Delivered,UPI
+51307,1365,2025-07-15,Delivered,UPI
+51308,1183,2024-12-09,Delivered,UPI
+51309,1113,2024-05-05,Delivered,UPI
+51310,1423,2024-09-17,Delivered,Debit Card
+51311,1140,2024-05-10,Delivered,UPI
+51312,1421,2025-05-08,Shipped,Debit Card
+51313,1246,2025-09-02,Delivered,UPI
+51314,1379,2025-03-09,Delivered,Credit Card
+51315,1284,2025-11-29,Delivered,Net Banking
+51316,1317,2025-08-23,Delivered,Cash
+51317,1402,2024-06-09,Delivered,UPI
+51318,1332,2025-07-23,Returned,Credit Card
+51319,1003,2025-12-18,Delivered,Wallet
+51320,1301,2025-04-17,Returned,Credit Card
+51321,1030,2025-06-22,Delivered,Net Banking
+51322,1148,2024-06-29,Delivered,UPI
+51323,1486,2024-05-30,Delivered,Debit Card
+51324,1296,2024-05-29,Delivered,UPI
+51325,1179,2024-05-27,Delivered,Cash
+51326,1358,2024-11-25,Delivered,Debit Card
+51327,1006,2025-06-30,Delivered,Cash
+51328,1476,2024-07-21,Processing,UPI
+51329,1171,2025-09-06,Delivered,UPI
+51330,1055,2024-06-10,Delivered,UPI
+51331,1070,2024-01-09,Delivered,Credit Card
+51332,1441,2025-06-04,Processing,UPI
+51333,1007,2024-05-21,Delivered,Debit Card
+51334,1085,2025-09-15,Shipped,Credit Card
+51335,1478,2024-01-04,Delivered,Debit Card
+51336,1479,2025-11-30,Shipped,Credit Card
+51337,1107,2024-12-25,Delivered,Credit Card
+51338,1466,2024-08-15,Processing,UPI
+51339,1300,2025-08-07,Cancelled,Cash
+51340,1300,2025-10-22,Delivered,Credit Card
+51341,1064,2025-03-28,Delivered,UPI
+51342,1333,2024-11-20,Delivered,Net Banking
+51343,1424,2024-09-01,Shipped,UPI
+51344,1450,2024-01-06,Delivered,Credit Card
+51345,1394,2025-07-10,Delivered,Credit Card
+51346,1204,2025-10-09,Delivered,UPI
+51347,1328,2025-02-02,Returned,Debit Card
+51348,1324,2024-06-28,Delivered,Credit Card
+51349,1497,2024-07-13,Delivered,UPI
+51350,1033,2025-07-14,Delivered,UPI
+51351,1485,2025-05-08,Cancelled,UPI
+51352,1364,2025-03-17,Delivered,UPI
+51353,1251,2024-01-03,Delivered,UPI
+51354,1409,2024-03-24,Delivered,Cash
+51355,1352,2025-04-26,Delivered,UPI
+51356,1392,2024-02-06,Delivered,Credit Card
+51357,1226,2024-11-07,Delivered,UPI
+51358,1430,2024-06-19,Delivered,Debit Card
+51359,1339,2024-03-03,Delivered,Debit Card
+51360,1351,2025-03-21,Cancelled,UPI
+51361,1093,2024-04-30,Shipped,UPI
+51362,1140,2024-03-11,Delivered,UPI
+51363,1205,2025-10-15,Delivered,Net Banking
+51364,1318,2024-07-01,Delivered,UPI
+51365,1001,2025-01-16,Cancelled,UPI
+51366,1026,2024-06-18,Delivered,Debit Card
+51367,1438,2024-01-29,Delivered,UPI
+51368,1399,2024-06-03,Cancelled,Debit Card
+51369,1423,2024-04-12,Delivered,Wallet
+51370,1257,2025-01-07,Cancelled,UPI
+51371,1382,2024-04-10,Shipped,UPI
+51372,1402,2025-06-20,Delivered,Credit Card
+51373,1357,2025-04-20,Delivered,Cash
+51374,1217,2024-05-17,Delivered,UPI
+51375,1256,2025-05-01,Delivered,Cash
+51376,1170,2025-02-09,Delivered,UPI
+51377,1325,2024-07-13,Processing,Cash
+51378,1261,2024-06-09,Delivered,Credit Card
+51379,1306,2025-06-24,Delivered,UPI
+51380,1318,2024-06-12,Delivered,UPI
+51381,1407,2025-11-25,Delivered,Wallet
+51382,1308,2025-07-27,Cancelled,Net Banking
+51383,1237,2024-06-11,Delivered,Debit Card
+51384,1400,2025-07-03,Shipped,Debit Card
+51385,1238,2025-09-18,Delivered,Wallet
+51386,1288,2025-10-13,Delivered,UPI
+51387,1345,2025-06-27,Delivered,Credit Card
+51388,1020,2024-06-24,Delivered,UPI
+51389,1137,2024-11-01,Processing,UPI
+51390,1007,2024-08-21,Processing,UPI
+51391,1457,2024-06-20,Delivered,Debit Card
+51392,1029,2025-04-05,Delivered,Debit Card
+51393,1151,2025-03-15,Processing,UPI
+51394,1226,2025-12-29,Delivered,UPI
+51395,1182,2025-02-05,Delivered,Wallet
+51396,1209,2025-11-26,Delivered,UPI
+51397,1139,2024-06-05,Delivered,Credit Card
+51398,1125,2024-03-01,Shipped,Credit Card
+51399,1457,2025-04-17,Delivered,Credit Card
+51400,1106,2024-12-27,Delivered,UPI
+51401,1379,2024-03-05,Delivered,Net Banking
+51402,1114,2025-11-02,Delivered,Net Banking
+51403,1471,2024-07-03,Delivered,UPI
+51404,1194,2024-07-16,Cancelled,Credit Card
+51405,1379,2024-07-17,Delivered,Wallet
+51406,1385,2024-04-17,Delivered,Wallet
+51407,1188,2025-08-16,Delivered,UPI
+51408,1436,2024-10-15,Delivered,Credit Card
+51409,1005,2024-06-15,Delivered,UPI
+51410,1174,2024-05-17,Delivered,UPI
+51411,1263,2024-09-12,Delivered,Debit Card
+51412,1223,2025-09-08,Delivered,UPI
+51413,1219,2025-09-14,Delivered,Credit Card
+51414,1151,2024-10-30,Delivered,Net Banking
+51415,1317,2024-10-23,Delivered,UPI
+51416,1277,2025-08-10,Delivered,UPI
+51417,1498,2025-08-20,Delivered,Debit Card
+51418,1098,2024-04-08,Shipped,Net Banking
+51419,1004,2025-01-22,Delivered,Credit Card
+51420,1496,2024-03-02,Shipped,UPI
+51421,1393,2025-01-22,Shipped,Net Banking
+51422,1332,2024-10-25,Shipped,Net Banking
+51423,1263,2025-10-15,Delivered,Wallet
+51424,1470,2024-05-07,Delivered,Debit Card
+51425,1219,2025-11-26,Delivered,UPI
+51426,1256,2024-10-17,Delivered,Net Banking
+51427,1058,2024-04-30,Delivered,Net Banking
+51428,1175,2024-06-11,Delivered,Credit Card
+51429,1331,2024-08-23,Delivered,Credit Card
+51430,1467,2024-11-13,Delivered,UPI
+51431,1136,2025-12-23,Delivered,UPI
+51432,1459,2024-10-25,Delivered,Cash
+51433,1482,2025-11-14,Delivered,Cash
+51434,1140,2025-06-01,Delivered,Debit Card
+51435,1206,2025-11-07,Delivered,UPI
+51436,1326,2025-09-16,Delivered,Credit Card
+51437,1234,2025-06-17,Delivered,Credit Card
+51438,1098,2025-05-09,Delivered,UPI
+51439,1172,2024-04-25,Delivered,Cash
+51440,1455,2025-09-24,Shipped,Credit Card
+51441,1441,2025-08-16,Processing,Credit Card
+51442,1392,2024-12-23,Delivered,UPI
+51443,1264,2025-10-08,Delivered,Cash
+51444,1049,2024-12-24,Delivered,Net Banking
+51445,1341,2024-05-27,Delivered,Net Banking
+51446,1423,2025-09-03,Delivered,Debit Card
+51447,1171,2025-07-04,Delivered,Cash
+51448,1258,2025-09-15,Delivered,UPI
+51449,1262,2024-10-10,Delivered,UPI
+51450,1375,2024-07-05,Delivered,Debit Card
+51451,1185,2024-09-16,Delivered,Credit Card
+51452,1065,2024-03-08,Delivered,UPI
+51453,1382,2025-09-23,Delivered,UPI
+51454,1271,2025-08-06,Delivered,Wallet
+51455,1401,2025-02-15,Shipped,Net Banking
+51456,1216,2025-10-04,Shipped,UPI
+51457,1176,2025-11-28,Delivered,Cash
+51458,1084,2024-06-07,Delivered,UPI
+51459,1196,2024-06-19,Returned,UPI
+51460,1149,2024-03-06,Delivered,Wallet
+51461,1324,2024-03-17,Delivered,UPI
+51462,1249,2024-10-10,Cancelled,Debit Card
+51463,1307,2025-08-22,Processing,Cash
+51464,1395,2024-10-03,Delivered,UPI
+51465,1046,2025-10-14,Cancelled,UPI
+51466,1107,2025-04-10,Processing,UPI
+51467,1216,2024-10-25,Delivered,Cash
+51468,1426,2025-06-02,Delivered,UPI
+51469,1451,2025-06-02,Delivered,Debit Card
+51470,1262,2024-03-01,Delivered,Net Banking
+51471,1034,2024-12-15,Processing,Debit Card
+51472,1484,2025-08-07,Delivered,UPI
+51473,1091,2025-11-06,Returned,Wallet
+51474,1279,2024-06-14,Delivered,Cash
+51475,1069,2024-01-07,Delivered,UPI
+51476,1168,2025-11-04,Processing,Net Banking
+51477,1490,2024-09-24,Delivered,Cash
+51478,1333,2024-06-03,Delivered,UPI
+51479,1459,2025-10-25,Delivered,Wallet
+51480,1332,2024-01-22,Delivered,UPI
+51481,1293,2025-02-06,Delivered,Credit Card
+51482,1455,2024-08-04,Cancelled,Credit Card
+51483,1166,2025-09-22,Delivered,Net Banking
+51484,1154,2025-03-12,Delivered,Debit Card
+51485,1152,2025-05-01,Processing,Wallet
+51486,1119,2025-11-15,Delivered,Debit Card
+51487,1243,2025-09-12,Delivered,UPI
+51488,1341,2025-04-10,Cancelled,Credit Card
+51489,1462,2025-01-14,Cancelled,Wallet
+51490,1123,2025-10-05,Delivered,UPI
+51491,1398,2024-01-26,Delivered,Wallet
+51492,1242,2024-01-06,Processing,Debit Card
+51493,1101,2025-05-03,Shipped,Cash
+51494,1486,2025-09-30,Delivered,Credit Card
+51495,1351,2024-05-26,Delivered,UPI
+51496,1391,2024-08-06,Delivered,Credit Card
+51497,1242,2024-05-16,Delivered,UPI
+51498,1406,2025-02-20,Delivered,UPI
+51499,1013,2025-02-07,Delivered,Debit Card
+51500,1045,2025-05-24,Delivered,UPI
+51501,1233,2025-12-20,Delivered,Debit Card
+51502,1222,2024-09-30,Delivered,Net Banking
+51503,1094,2025-07-18,Delivered,Debit Card
+51504,1275,2025-01-12,Delivered,Wallet
+51505,1337,2025-03-08,Delivered,UPI
+51506,1221,2024-07-27,Delivered,UPI
+51507,1245,2024-12-07,Delivered,Cash
+51508,1281,2025-04-18,Delivered,Net Banking
+51509,1288,2024-02-14,Shipped,Net Banking
+51510,1083,2024-01-21,Delivered,Wallet
+51511,1400,2024-07-25,Processing,UPI
+51512,1458,2025-04-19,Cancelled,Net Banking
+51513,1357,2024-12-31,Delivered,Wallet
+51514,1241,2024-07-17,Delivered,Cash
+51515,1294,2024-08-13,Delivered,UPI
+51516,1355,2024-10-23,Cancelled,Cash
+51517,1260,2025-08-07,Delivered,Debit Card
+51518,1229,2024-12-10,Delivered,Debit Card
+51519,1272,2025-03-24,Delivered,UPI
+51520,1459,2025-11-04,Delivered,Credit Card
+51521,1344,2024-11-03,Delivered,Credit Card
+51522,1023,2025-10-13,Delivered,UPI
+51523,1276,2024-09-27,Delivered,Cash
+51524,1134,2025-08-25,Shipped,Cash
+51525,1043,2024-07-23,Delivered,Credit Card
+51526,1261,2024-10-08,Delivered,Debit Card
+51527,1139,2024-12-26,Delivered,Debit Card
+51528,1180,2024-04-22,Delivered,UPI
+51529,1413,2024-06-21,Delivered,UPI
+51530,1065,2025-09-29,Delivered,Credit Card
+51531,1295,2025-10-18,Shipped,Credit Card
+51532,1063,2024-02-24,Delivered,UPI
+51533,1388,2024-09-15,Delivered,Credit Card
+51534,1195,2024-10-08,Delivered,Cash
+51535,1359,2024-08-24,Delivered,Net Banking
+51536,1226,2024-04-25,Delivered,UPI
+51537,1164,2025-10-06,Delivered,Debit Card
+51538,1002,2024-05-18,Delivered,Cash
+51539,1172,2025-09-29,Delivered,UPI
+51540,1167,2025-10-25,Delivered,UPI
+51541,1481,2024-04-26,Delivered,UPI
+51542,1021,2025-10-04,Delivered,Cash
+51543,1121,2025-10-27,Delivered,UPI
+51544,1256,2024-08-06,Delivered,Wallet
+51545,1121,2024-12-31,Delivered,Cash
+51546,1389,2024-09-22,Delivered,Debit Card
+51547,1290,2024-08-29,Delivered,UPI
+51548,1204,2024-07-06,Delivered,Net Banking
+51549,1097,2024-05-15,Delivered,UPI
+51550,1458,2025-05-05,Delivered,UPI
+51551,1360,2025-01-15,Delivered,Cash
+51552,1474,2025-10-25,Delivered,Debit Card
+51553,1297,2025-07-18,Delivered,Cash
+51554,1261,2025-12-28,Processing,Cash
+51555,1357,2025-05-04,Delivered,UPI
+51556,1088,2024-12-29,Delivered,UPI
+51557,1225,2025-10-09,Delivered,UPI
+51558,1115,2025-08-23,Delivered,Wallet
+51559,1073,2024-05-06,Delivered,UPI
+51560,1124,2024-04-10,Delivered,Debit Card
+51561,1202,2024-08-16,Processing,Net Banking
+51562,1049,2025-05-10,Delivered,UPI
+51563,1183,2024-03-23,Delivered,Net Banking
+51564,1009,2025-08-03,Shipped,Debit Card
+51565,1030,2024-09-10,Delivered,Debit Card
+51566,1298,2025-01-14,Processing,Cash
+51567,1414,2024-05-20,Delivered,Cash
+51568,1143,2025-05-12,Delivered,Credit Card
+51569,1383,2024-12-24,Delivered,UPI
+51570,1284,2025-03-05,Delivered,Credit Card
+51571,1219,2024-10-07,Cancelled,UPI
+51572,1199,2024-12-29,Delivered,UPI
+51573,1218,2025-06-03,Processing,Cash
+51574,1047,2024-12-19,Delivered,Cash
+51575,1322,2024-06-19,Delivered,UPI
+51576,1021,2024-07-14,Delivered,Cash
+51577,1332,2025-07-27,Delivered,UPI
+51578,1372,2025-06-05,Shipped,Debit Card
+51579,1058,2025-03-01,Returned,UPI
+51580,1243,2025-06-27,Delivered,UPI
+51581,1139,2024-12-06,Shipped,Wallet
+51582,1485,2024-09-03,Delivered,UPI
+51583,1413,2025-02-04,Processing,Cash
+51584,1283,2025-03-14,Shipped,UPI
+51585,1300,2024-02-14,Delivered,UPI
+51586,1185,2024-09-04,Returned,UPI
+51587,1280,2024-11-13,Shipped,UPI
+51588,1403,2025-03-31,Delivered,UPI
+51589,1217,2025-12-07,Delivered,UPI
+51590,1426,2024-02-24,Delivered,Cash
+51591,1400,2024-04-07,Delivered,Net Banking
+51592,1478,2025-01-19,Delivered,UPI
+51593,1140,2024-09-08,Delivered,UPI
+51594,1226,2024-01-27,Delivered,UPI
+51595,1465,2025-09-27,Delivered,Debit Card
+51596,1375,2024-08-17,Processing,UPI
+51597,1323,2025-11-06,Delivered,Wallet
+51598,1272,2024-12-31,Delivered,Debit Card
+51599,1033,2024-06-04,Delivered,Cash
+51600,1419,2025-05-11,Delivered,Credit Card
+51601,1161,2025-01-10,Delivered,Wallet
+51602,1445,2024-08-06,Processing,UPI
+51603,1266,2024-11-30,Delivered,Wallet
+51604,1218,2024-07-10,Delivered,Cash
+51605,1170,2025-09-22,Cancelled,Wallet
+51606,1222,2025-11-22,Returned,Credit Card
+51607,1096,2025-11-28,Delivered,Debit Card
+51608,1117,2024-09-25,Delivered,UPI
+51609,1497,2025-11-19,Cancelled,UPI
+51610,1403,2024-06-24,Delivered,UPI
+51611,1256,2024-02-13,Delivered,UPI
+51612,1376,2024-02-16,Delivered,Cash
+51613,1141,2024-02-09,Delivered,Credit Card
+51614,1325,2024-09-15,Delivered,Debit Card
+51615,1147,2024-09-10,Delivered,Debit Card
+51616,1295,2025-10-08,Processing,UPI
+51617,1181,2024-10-30,Shipped,UPI
+51618,1211,2025-09-10,Delivered,Wallet
+51619,1069,2024-05-20,Delivered,Net Banking
+51620,1389,2025-01-28,Delivered,Cash
+51621,1184,2024-07-24,Delivered,Debit Card
+51622,1197,2024-10-18,Delivered,Wallet
+51623,1343,2024-06-21,Returned,Debit Card
+51624,1058,2024-10-26,Cancelled,Net Banking
+51625,1033,2025-04-11,Delivered,UPI
+51626,1435,2024-01-29,Delivered,Net Banking
+51627,1256,2025-11-24,Delivered,Wallet
+51628,1203,2025-06-11,Delivered,UPI
+51629,1427,2024-06-17,Delivered,UPI
+51630,1440,2024-10-02,Processing,Cash
+51631,1476,2025-07-06,Delivered,UPI
+51632,1327,2024-10-16,Delivered,Cash
+51633,1033,2025-10-20,Delivered,Credit Card
+51634,1276,2025-01-27,Delivered,Wallet
+51635,1267,2024-09-24,Shipped,Wallet
+51636,1156,2024-03-28,Returned,Wallet
+51637,1399,2024-12-15,Delivered,Debit Card
+51638,1237,2025-01-11,Delivered,UPI
+51639,1260,2024-11-15,Delivered,Debit Card
+51640,1007,2025-12-31,Shipped,UPI
+51641,1348,2024-07-20,Delivered,Debit Card
+51642,1016,2024-05-02,Delivered,UPI
+51643,1257,2025-07-17,Delivered,Cash
+51644,1193,2025-07-04,Cancelled,Credit Card
+51645,1412,2024-08-14,Shipped,Debit Card
+51646,1463,2025-05-08,Delivered,UPI
+51647,1189,2024-10-13,Shipped,Credit Card
+51648,1362,2025-08-25,Delivered,UPI
+51649,1014,2025-12-08,Delivered,Debit Card
+51650,1432,2024-08-29,Delivered,Debit Card
+51651,1056,2025-09-21,Processing,Credit Card
+51652,1209,2024-05-20,Delivered,Debit Card
+51653,1125,2025-02-04,Delivered,UPI
+51654,1035,2025-11-21,Delivered,UPI
+51655,1172,2025-06-05,Delivered,UPI
+51656,1463,2025-04-11,Delivered,UPI
+51657,1202,2024-12-06,Delivered,Debit Card
+51658,1334,2025-07-07,Delivered,Debit Card
+51659,1485,2024-03-31,Cancelled,Credit Card
+51660,1481,2025-01-14,Delivered,UPI
+51661,1111,2024-09-07,Delivered,UPI
+51662,1167,2025-03-15,Delivered,Cash
+51663,1493,2025-07-11,Delivered,Cash
+51664,1013,2025-11-11,Cancelled,Cash
+51665,1162,2025-03-08,Shipped,Debit Card
+51666,1444,2025-06-17,Delivered,Credit Card
+51667,1203,2025-01-13,Delivered,Net Banking
+51668,1245,2025-03-15,Delivered,Cash
+51669,1219,2025-11-16,Delivered,Debit Card
+51670,1462,2025-07-15,Delivered,Cash
+51671,1110,2025-01-26,Delivered,UPI
+51672,1382,2024-01-07,Returned,Credit Card
+51673,1053,2025-03-08,Delivered,Net Banking
+51674,1416,2024-08-03,Processing,Net Banking
+51675,1322,2024-03-09,Delivered,UPI
+51676,1011,2024-09-28,Delivered,UPI
+51677,1110,2025-08-19,Delivered,Credit Card
+51678,1310,2025-11-30,Shipped,Wallet
+51679,1302,2025-12-16,Delivered,Credit Card
+51680,1395,2024-06-02,Delivered,UPI
+51681,1015,2024-08-15,Processing,Debit Card
+51682,1097,2025-08-12,Delivered,Credit Card
+51683,1397,2025-08-01,Delivered,Credit Card
+51684,1010,2024-11-17,Delivered,UPI
+51685,1228,2024-09-22,Delivered,UPI
+51686,1092,2025-03-21,Delivered,Credit Card
+51687,1177,2025-06-06,Shipped,Wallet
+51688,1248,2024-06-18,Delivered,Net Banking
+51689,1414,2025-01-25,Delivered,UPI
+51690,1096,2025-09-29,Delivered,UPI
+51691,1046,2024-10-09,Shipped,UPI
+51692,1015,2025-12-21,Delivered,Credit Card
+51693,1457,2025-02-12,Delivered,Credit Card
+51694,1444,2024-11-16,Delivered,Credit Card
+51695,1326,2024-11-09,Delivered,UPI
+51696,1404,2024-07-16,Delivered,UPI
+51697,1003,2024-02-14,Delivered,Net Banking
+51698,1175,2025-02-09,Delivered,UPI
+51699,1109,2024-06-02,Delivered,Credit Card
+51700,1167,2024-01-29,Returned,UPI
+51701,1372,2024-01-17,Delivered,UPI
+51702,1190,2024-04-13,Delivered,Debit Card
+51703,1075,2024-03-26,Delivered,UPI
+51704,1056,2024-03-20,Delivered,Cash
+51705,1424,2024-04-28,Delivered,Debit Card
+51706,1290,2025-09-25,Delivered,Cash
+51707,1027,2024-03-15,Shipped,UPI
+51708,1452,2024-09-15,Delivered,Net Banking
+51709,1014,2025-08-22,Delivered,Cash
+51710,1456,2025-08-05,Returned,UPI
+51711,1091,2025-06-18,Delivered,Credit Card
+51712,1205,2025-02-19,Delivered,Credit Card
+51713,1037,2024-11-29,Delivered,UPI
+51714,1197,2024-01-11,Delivered,Net Banking
+51715,1003,2024-05-28,Delivered,Wallet
+51716,1396,2025-03-31,Delivered,Credit Card
+51717,1383,2024-01-01,Delivered,UPI
+51718,1103,2024-09-27,Cancelled,UPI
+51719,1141,2024-07-25,Returned,Cash
+51720,1440,2024-08-20,Delivered,Cash
+51721,1363,2024-12-31,Processing,Net Banking
+51722,1054,2025-08-09,Shipped,UPI
+51723,1147,2025-02-23,Delivered,Cash
+51724,1058,2024-03-09,Delivered,Wallet
+51725,1135,2025-05-01,Shipped,UPI
+51726,1356,2025-06-04,Cancelled,Credit Card
+51727,1256,2024-02-08,Shipped,Net Banking
+51728,1055,2024-03-24,Processing,Debit Card
+51729,1254,2025-06-07,Delivered,Credit Card
+51730,1418,2024-07-29,Delivered,Debit Card
+51731,1496,2024-05-14,Processing,Wallet
+51732,1247,2025-12-03,Delivered,UPI
+51733,1374,2024-09-30,Delivered,UPI
+51734,1357,2024-11-02,Delivered,UPI
+51735,1497,2024-06-15,Delivered,UPI
+51736,1359,2024-05-09,Returned,UPI
+51737,1120,2025-10-25,Delivered,Cash
+51738,1342,2025-05-29,Processing,Debit Card
+51739,1251,2025-03-21,Delivered,UPI
+51740,1411,2025-07-31,Delivered,Credit Card
+51741,1026,2025-10-06,Delivered,Debit Card
+51742,1101,2024-07-21,Delivered,UPI
+51743,1203,2024-05-05,Cancelled,UPI
+51744,1077,2024-11-04,Shipped,Debit Card
+51745,1233,2024-01-12,Processing,Credit Card
+51746,1046,2024-03-18,Delivered,Debit Card
+51747,1334,2025-10-14,Delivered,UPI
+51748,1143,2025-06-20,Delivered,Cash
+51749,1306,2025-07-19,Delivered,UPI
+51750,1071,2025-12-31,Delivered,Wallet
+51751,1194,2025-01-21,Returned,UPI
+51752,1211,2025-11-09,Delivered,Credit Card
+51753,1240,2025-09-14,Delivered,Wallet
+51754,1482,2025-04-12,Delivered,Credit Card
+51755,1454,2024-10-30,Delivered,Wallet
+51756,1030,2025-11-19,Delivered,UPI
+51757,1491,2025-12-12,Delivered,Debit Card
+51758,1342,2025-09-20,Delivered,Credit Card
+51759,1275,2024-12-03,Delivered,Cash
+51760,1315,2024-01-13,Delivered,UPI
+51761,1151,2025-06-02,Processing,Wallet
+51762,1182,2025-02-26,Delivered,UPI
+51763,1055,2024-08-07,Delivered,UPI
+51764,1484,2025-02-08,Processing,UPI
+51765,1010,2025-12-04,Delivered,Cash
+51766,1366,2025-09-27,Delivered,UPI
+51767,1197,2025-02-21,Delivered,Debit Card
+51768,1022,2025-06-15,Delivered,UPI
+51769,1242,2024-03-21,Delivered,Credit Card
+51770,1490,2024-11-10,Delivered,Wallet
+51771,1353,2024-03-19,Delivered,Cash
+51772,1061,2025-07-10,Delivered,UPI
+51773,1238,2024-08-03,Delivered,UPI
+51774,1396,2024-07-20,Delivered,UPI
+51775,1335,2025-04-18,Delivered,Credit Card
+51776,1372,2025-05-31,Delivered,UPI
+51777,1451,2025-08-19,Delivered,Debit Card
+51778,1129,2024-12-12,Delivered,Net Banking
+51779,1452,2025-09-15,Delivered,Net Banking
+51780,1045,2024-02-19,Delivered,Cash
+51781,1319,2025-03-02,Cancelled,Debit Card
+51782,1161,2025-09-27,Delivered,UPI
+51783,1270,2024-04-29,Shipped,Cash
+51784,1031,2024-02-23,Delivered,Credit Card
+51785,1269,2025-03-29,Delivered,UPI
+51786,1070,2024-09-27,Delivered,UPI
+51787,1088,2024-09-23,Delivered,UPI
+51788,1398,2024-04-09,Delivered,Wallet
+51789,1347,2025-06-07,Delivered,UPI
+51790,1391,2024-07-23,Processing,Credit Card
+51791,1189,2024-02-09,Delivered,Wallet
+51792,1038,2024-10-01,Delivered,Debit Card
+51793,1416,2024-02-11,Delivered,Net Banking
+51794,1210,2024-07-13,Cancelled,Net Banking
+51795,1428,2025-04-19,Delivered,Credit Card
+51796,1160,2025-10-30,Delivered,UPI
+51797,1388,2025-07-02,Delivered,Debit Card
+51798,1176,2025-10-04,Delivered,UPI
+51799,1034,2025-09-05,Delivered,Wallet
+51800,1277,2024-11-20,Delivered,Net Banking
